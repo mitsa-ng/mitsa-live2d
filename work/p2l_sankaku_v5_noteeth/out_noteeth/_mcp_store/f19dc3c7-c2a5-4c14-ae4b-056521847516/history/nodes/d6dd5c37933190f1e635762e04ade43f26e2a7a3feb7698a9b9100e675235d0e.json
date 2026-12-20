@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-3a6e3caf-1cdc-4d5b-a371-c99c6f30b3a9",
+    "parentId": "history-4c1a3c0a-3f52-4091-b890-94bf4a9e0f48",
+    "revisionId": "revision-6aed36f7bc38049e0ba7bfa704f4e2766d4f5959bdddd6a544d1931d5caca448",
+    "snapshotHash": "revision-6aed36f7bc38049e0ba7bfa704f4e2766d4f5959bdddd6a544d1931d5caca448",
+    "summary": "Updated mesh settings for hair_gather",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:27:37.934947Z"
+}

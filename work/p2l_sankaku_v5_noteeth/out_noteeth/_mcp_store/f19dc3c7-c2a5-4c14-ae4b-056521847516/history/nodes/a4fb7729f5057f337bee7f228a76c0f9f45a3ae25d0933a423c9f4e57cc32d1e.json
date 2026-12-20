@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-90f656ca-c49b-4b8e-aa97-503c553943f9",
+    "parentId": "history-2fe381a8-b291-46be-b6a1-1974e5760e05",
+    "revisionId": "revision-3b4d660d0882084fd6eb8590919ef3e24c12320ee5d1dd83b2efb9c0a7a5f063",
+    "snapshotHash": "revision-3b4d660d0882084fd6eb8590919ef3e24c12320ee5d1dd83b2efb9c0a7a5f063",
+    "summary": "Updated mesh settings for hair_front",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:27:40.128195Z"
+}

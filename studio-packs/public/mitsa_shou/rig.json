@@ -1,0 +1,470 @@
+{
+  "schema": 2,
+  "modelName": "Mitsa (hand pose) · artist-layered 20-part rig",
+  "version": "1.2.1",
+  "headPivot": [
+    342,
+    605
+  ],
+  "neckPivot": [
+    352,
+    625
+  ],
+  "eyeLCenter": [
+    446,
+    438
+  ],
+  "eyeRCenter": [
+    261,
+    441
+  ],
+  "mouthCenter": [
+    338,
+    540
+  ],
+  "bust": false,
+  "canvasWidth": 768,
+  "canvasHeight": 1024,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发（补色）",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        342,
+        300
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/mitsa_shou/parts/back_hair.png",
+      "bounds": {
+        "x": 66,
+        "y": 46,
+        "w": 645,
+        "h": 560
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body Inner",
+      "nameZh": "外套",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        352,
+        640
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/mitsa_shou/parts/body_inner.png",
+      "bounds": {
+        "x": 153,
+        "y": 627,
+        "w": 413,
+        "h": 397
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_shirt",
+      "name": "Body Shirt",
+      "nameZh": "衬衫",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        352,
+        640
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/mitsa_shou/parts/body_shirt.png",
+      "bounds": {
+        "x": 262,
+        "y": 582,
+        "w": 232,
+        "h": 291
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_tie",
+      "name": "Body Tie",
+      "nameZh": "领带",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        348,
+        640
+      ],
+      "meshCols": 4,
+      "meshRows": 10,
+      "src": "./characters/mitsa_shou/parts/body_tie.png",
+      "bounds": {
+        "x": 315,
+        "y": 632,
+        "w": 65,
+        "h": 164
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "Ear L",
+      "nameZh": "耳朵",
+      "group": "head",
+      "zIndex": 4,
+      "pivot": [
+        547,
+        459
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/ear_L.png",
+      "bounds": {
+        "x": 507,
+        "y": 402,
+        "w": 81,
+        "h": 114
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸部",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        342,
+        605
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/mitsa_shou/parts/face_base.png",
+      "bounds": {
+        "x": 164,
+        "y": 313,
+        "w": 373,
+        "h": 299
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "张嘴",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        338,
+        540
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/mitsa_shou/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 318,
+        "y": 529,
+        "w": 41,
+        "h": 33
+      },
+      "visible": true,
+      "opacity": 0
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Mouth Pout",
+      "nameZh": "O 口型",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        338,
+        540
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/mitsa_shou/parts/mouth_pout.png",
+      "bounds": {
+        "x": 325,
+        "y": 532,
+        "w": 27,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 0
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Mouth Closed",
+      "nameZh": "嘴巴",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        338,
+        540
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/mitsa_shou/parts/mouth_closed.png",
+      "bounds": {
+        "x": 318,
+        "y": 533,
+        "w": 41,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hand_R",
+      "name": "Hand R",
+      "nameZh": "右手",
+      "group": "body",
+      "zIndex": 9,
+      "pivot": [
+        302,
+        690
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/mitsa_shou/parts/hand_R.png",
+      "bounds": {
+        "x": 220,
+        "y": 536,
+        "w": 125,
+        "h": 146
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Eye R Sclera",
+      "nameZh": "eye_R_sclera",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        260,
+        442
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 211,
+        "y": 413,
+        "w": 99,
+        "h": 59
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Eye L Sclera",
+      "nameZh": "eye_L_sclera",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        446,
+        438
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 396,
+        "y": 409,
+        "w": 101,
+        "h": 59
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Eye R Iris",
+      "nameZh": "eye_R_iris",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        261,
+        441
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/mitsa_shou/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 224,
+        "y": 408,
+        "w": 75,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Eye L Iris",
+      "nameZh": "eye_L_iris",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        446,
+        438
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/mitsa_shou/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 408,
+        "y": 404,
+        "w": 77,
+        "h": 68
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Eye R Lashes Upper",
+      "nameZh": "右眼睫毛",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        260,
+        442
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 194,
+        "y": 389,
+        "w": 124,
+        "h": 91
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Eye L Lashes Upper",
+      "nameZh": "左眼睫毛",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        446,
+        438
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 387,
+        "y": 383,
+        "w": 125,
+        "h": 95
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Eye R Closed",
+      "nameZh": "eye_R_closed",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        260,
+        442
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 222,
+        "y": 446,
+        "w": 77,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 0
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Eye L Closed",
+      "nameZh": "eye_L_closed",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        446,
+        438
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/mitsa_shou/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 407,
+        "y": 442,
+        "w": 79,
+        "h": 29
+      },
+      "visible": true,
+      "opacity": 0
+    },
+    {
+      "id": "hat",
+      "name": "Hat",
+      "nameZh": "帽子",
+      "group": "head",
+      "zIndex": 18,
+      "pivot": [
+        342,
+        200
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/mitsa_shou/parts/hat.png",
+      "bounds": {
+        "x": 109,
+        "y": 40,
+        "w": 608,
+        "h": 487
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Hair Bangs",
+      "nameZh": "前发",
+      "group": "hair",
+      "zIndex": 19,
+      "pivot": [
+        342,
+        240
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/mitsa_shou/parts/hair_bangs.png",
+      "bounds": {
+        "x": 35,
+        "y": 203,
+        "w": 576,
+        "h": 313
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

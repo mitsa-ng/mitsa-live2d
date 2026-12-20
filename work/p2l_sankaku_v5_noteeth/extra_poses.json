@@ -1,0 +1,5 @@
+[
+  { "ParamEyeLOpen": 0.0, "ParamEyeLSmile": 1.0, "ParamMouthForm": 1.0, "ParamMouthOpenY": 0.65 },
+  { "ParamEyeLOpen": 0.72, "ParamEyeROpen": 0.72, "ParamEyeBallX": 0.35, "ParamBrowLY": -0.25, "ParamBrowRY": 0.25, "ParamMouthForm": 1.0, "ParamMouthOpenY": 0.25 },
+  { "ParamEyeLOpen": 0.65, "ParamEyeROpen": 0.65, "ParamEyeBallX": -0.45, "ParamBrowLY": -0.4, "ParamBrowRY": -0.4, "ParamMouthForm": -0.6, "ParamMouthOpenY": 0.0 }
+]

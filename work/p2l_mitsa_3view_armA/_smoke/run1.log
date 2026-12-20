@@ -1,0 +1,15 @@
+Downloading opencv-python-headless (24.6MiB)
+ Downloaded opencv-python-headless
+Installed 6 packages in 213ms
+Traceback (most recent call last):
+  File "/Users/mac/.agents/skills/live2d-from-image/scripts/live2d_pipeline.py", line 2271, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Users/mac/.agents/skills/live2d-from-image/scripts/live2d_pipeline.py", line 2240, in main
+    report = run_p2l_pipeline(
+             ^^^^^^^^^^^^^^^^^
+  File "/Users/mac/.agents/skills/live2d-from-image/scripts/live2d_pipeline.py", line 1929, in run_p2l_pipeline
+    wait_fn(actual_port, proc, token=token)
+  File "/Users/mac/.agents/skills/live2d-from-image/scripts/live2d_pipeline.py", line 1527, in wait_for_mcp
+    raise MCPExitedEarly(f"PSD2Live MCP exited early with code {proc.returncode}")
+MCPExitedEarly: PSD2Live MCP exited early with code -9

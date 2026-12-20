@@ -1,0 +1,130 @@
+{
+ "modifier_updates": {
+  "face": {
+   "strength": 0.46,
+   "tuning": {
+    "headShellTurn": 0.34
+   },
+   "values": {
+    "turn": 20.0,
+    "look": 42.0,
+    "depth": 24.0
+   }
+  }
+ },
+ "disable_modifiers": [
+  "hair",
+  "eye.see-through",
+  "brow.see-through",
+  "mouth.outline"
+ ],
+ "author_axes": [
+  {
+   "summary": "Fringe Sway",
+   "parameter": {
+    "id": "ParamFringeX",
+    "name": "Fringe Sway",
+    "min": -1,
+    "max": 1,
+    "default": 0
+   },
+   "shapes": [
+    {
+     "target": "layer:hair_front",
+     "value": -1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        -0.01,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "target": "layer:hair_front",
+     "value": 1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        0.01,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "target": "layer:hair_back",
+     "value": -1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        -0.01,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "target": "layer:hair_back",
+     "value": 1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        0.01,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "physics_modifiers": [
+  {
+   "id": "PhysFringe",
+   "name": "Fringe Sway",
+   "layer_ids": [
+    "hair_front",
+    "hair_back"
+   ],
+   "inputs": [
+    {
+     "parameter": "ParamAngleX",
+     "weight": 70,
+     "type": "x"
+    },
+    {
+     "parameter": "ParamAngleZ",
+     "weight": 30,
+     "type": "angle"
+    }
+   ],
+   "outputs": [
+    {
+     "parameter": "ParamFringeX",
+     "vertex": 1,
+     "scale": 1.8
+    }
+   ],
+   "segments": [
+    {
+     "length": 10,
+     "mobility": 0.92,
+     "delay": 0.9,
+     "acceleration": 1.1
+    }
+   ]
+  }
+ ],
+ "vts_tracking": true,
+ "web_ui": {
+  "title": "mitsa Live2D（三視圖版）",
+  "sliders": true,
+  "camera": true
+ }
+}

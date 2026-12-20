@@ -1,0 +1,148 @@
+{
+ "format": "l2d-nb3-parts",
+ "version": 1,
+ "name": "mitsa",
+ "canvas": "front",
+ "looks": {
+  "front": {
+   "source": "source_nohat.png",
+   "switch_id": 0
+  }
+ },
+ "parts": [
+  {
+   "input": "jacket_back.png",
+   "id": "jacket_back",
+   "group": "body",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "input": "hair_back.png",
+   "id": "hair_back",
+   "group": "head/hair",
+   "tags": [
+    "headwear"
+   ]
+  },
+  {
+   "input": "body.png",
+   "id": "body",
+   "group": "body",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "input": "jacket_front.png",
+   "id": "jacket_front",
+   "group": "body",
+   "tags": [
+    "clothes"
+   ]
+  },
+  {
+   "input": "face.png",
+   "id": "face",
+   "group": "head/face",
+   "tags": [
+    "face"
+   ]
+  },
+  {
+   "input": "mouth_cover.png",
+   "id": "mouth_cover",
+   "group": "head/face",
+   "tags": [
+    "mouth",
+    "closed"
+   ],
+   "register": "none",
+   "layout": false
+  },
+  {
+   "input": "mouth_closed.png",
+   "id": "mouth_closed",
+   "group": "head/face",
+   "tags": [
+    "mouth",
+    "closed"
+   ],
+   "register": "none"
+  },
+  {
+   "input": "mouth_open.png",
+   "id": "mouth_open",
+   "group": "head/face",
+   "tags": [
+    "mouth",
+    "open"
+   ],
+   "check": false,
+   "reproject": false
+  },
+  {
+   "input": "eye_white.png",
+   "id": "eye_white",
+   "group": "head/eyes",
+   "tags": [
+    "eye",
+    "white"
+   ],
+   "split": "lr"
+  },
+  {
+   "input": "eye_iris.png",
+   "id": "eye_iris",
+   "group": "head/eyes",
+   "tags": [
+    "eye",
+    "iris"
+   ],
+   "split": "lr"
+  },
+  {
+   "input": "eye_lash.png",
+   "id": "eye_lash",
+   "group": "head/eyes",
+   "tags": [
+    "eye",
+    "lash",
+    "upper"
+   ],
+   "split": "lr"
+  },
+  {
+   "input": "eye_close.png",
+   "id": "eye_close",
+   "group": "head/eyes",
+   "tags": [
+    "eye",
+    "close"
+   ],
+   "split": "lr",
+   "check": false,
+   "reproject": false
+  },
+  {
+   "input": "brows.png",
+   "id": "brow",
+   "group": "head/eyes",
+   "tags": [
+    "brow"
+   ],
+   "split": "lr"
+  },
+  {
+   "input": "hair_front.png",
+   "id": "hair_front",
+   "group": "head/hair",
+   "tags": [
+    "hair",
+    "front"
+   ]
+  }
+ ],
+ "face_midline_x": 887
+}

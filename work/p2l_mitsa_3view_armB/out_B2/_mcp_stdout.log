@@ -1,0 +1,7 @@
+endpoint http://127.0.0.1:64374/mcp
+token <REDACTED>
+profile core
+store /Users/mac/Movies/L2D/work/p2l_mitsa_3view_armB/out_B2/_mcp_store
+capabilities view_sample_motion=no
+instance gui-59286-1797714827338
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory

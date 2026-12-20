@@ -1,0 +1,609 @@
+{
+  "name": "mitsa_v2",
+  "canvas": [
+    1728,
+    2304
+  ],
+  "ok": true,
+  "failures": [],
+  "flags": [
+    "unused-input: source.png"
+  ],
+  "warnings": [],
+  "thresholds": {
+    "min_look_iou": 0.98,
+    "min_part_match": 0.8
+  },
+  "midline_x": 863.0,
+  "looks": {
+    "default": {
+      "iou": 0.999885,
+      "parts": 9
+    }
+  },
+  "parts": {
+    "hair_back": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.4623,
+        "match": 0.4623,
+        "refine": null,
+        "reason": "ECC did not converge"
+      },
+      "flags": [],
+      "visible_fraction": 0.030066,
+      "match_before": 1.0,
+      "colour": {
+        "applied": true,
+        "pixels": 15361,
+        "gain": [
+          0.9993,
+          0.9994,
+          0.9994
+        ],
+        "offset": [
+          0.03,
+          0.0,
+          0.01
+        ]
+      },
+      "match_after": 1.0,
+      "layers": [
+        "hair_back"
+      ]
+    },
+    "body_clothes": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.9998,
+        "match": 0.9998,
+        "refine": {
+          "scale": [
+            0.999998,
+            0.999966
+          ],
+          "rotation_deg": 9e-06,
+          "shear_deg": 1e-05,
+          "shift": [
+            -0.0,
+            0.0094
+          ]
+        },
+        "reason": "match gain +0.00 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 0.998788,
+      "match_before": 1.0,
+      "colour": {
+        "applied": true,
+        "pixels": 911315,
+        "gain": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "match_after": 1.0,
+      "layers": [
+        "body_clothes"
+      ]
+    },
+    "face_base": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.3783,
+        "match": 0.3783,
+        "refine": {
+          "scale": [
+            1.027701,
+            1.113767
+          ],
+          "rotation_deg": -0.473971,
+          "shear_deg": -1.201275,
+          "shift": [
+            4.6434,
+            -37.6651
+          ]
+        },
+        "reason": "scale 1.0277 x 1.1138 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.373429,
+      "match_before": 0.998666,
+      "colour": {
+        "applied": true,
+        "pixels": 137896,
+        "gain": [
+          0.9986,
+          0.9986,
+          0.9986
+        ],
+        "offset": [
+          0.21,
+          0.17,
+          0.15
+        ]
+      },
+      "match_after": 0.99894,
+      "layers": [
+        "face_base"
+      ]
+    },
+    "mouth_open": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.0071,
+        "match": 0.0071,
+        "refine": null,
+        "reason": "ECC did not converge"
+      },
+      "flags": [],
+      "visible_fraction": null,
+      "match_before": null,
+      "colour": {
+        "applied": false,
+        "reason": "check is off"
+      },
+      "match_after": null,
+      "layers": [
+        "mouth_open"
+      ]
+    },
+    "eye_white": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.3339,
+        "match": 0.3339,
+        "refine": {
+          "scale": [
+            0.581645,
+            2.768473
+          ],
+          "rotation_deg": -33.153129,
+          "shear_deg": 22.63406,
+          "shift": [
+            -81.8804,
+            33.9468
+          ]
+        },
+        "reason": "scale 0.5816 x 2.7685 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.30941,
+      "match_before": 0.997662,
+      "colour": {
+        "applied": true,
+        "pixels": 7699,
+        "gain": [
+          1.0102,
+          1.0078,
+          1.0087
+        ],
+        "offset": [
+          -2.79,
+          -2.21,
+          -2.47
+        ]
+      },
+      "match_after": 0.998746,
+      "layers": [
+        "eye_white_r",
+        "eye_white_l"
+      ]
+    },
+    "eye_iris": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.9831,
+        "match": 0.9831,
+        "refine": {
+          "scale": [
+            1.000209,
+            0.98978
+          ],
+          "rotation_deg": 0.004609,
+          "shear_deg": 0.012175,
+          "shift": [
+            -0.0082,
+            -0.2068
+          ]
+        },
+        "reason": "match gain -2.15 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 0.979187,
+      "match_before": 0.998795,
+      "colour": {
+        "applied": true,
+        "pixels": 16592,
+        "gain": [
+          0.9977,
+          0.9973,
+          0.9974
+        ],
+        "offset": [
+          0.31,
+          0.41,
+          0.33
+        ]
+      },
+      "match_after": 0.998238,
+      "layers": [
+        "eye_iris_r",
+        "eye_iris_l"
+      ]
+    },
+    "eye_lash": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.9938,
+        "match": 0.9938,
+        "refine": {
+          "scale": [
+            0.97138,
+            0.712044
+          ],
+          "rotation_deg": -0.039688,
+          "shear_deg": -19.07791,
+          "shift": [
+            -13.1104,
+            -15.5991
+          ]
+        },
+        "reason": "scale 0.9714 x 0.7120 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.990778,
+      "match_before": 0.995597,
+      "colour": {
+        "applied": true,
+        "pixels": 8176,
+        "gain": [
+          1.0029,
+          1.0037,
+          1.0028
+        ],
+        "offset": [
+          0.26,
+          0.39,
+          0.39
+        ]
+      },
+      "match_after": 0.998768,
+      "layers": [
+        "eye_lash_r",
+        "eye_lash_l"
+      ]
+    },
+    "eye_close": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.1155,
+        "match": 0.1155,
+        "refine": {
+          "scale": [
+            0.948315,
+            0.200893
+          ],
+          "rotation_deg": -0.046452,
+          "shear_deg": -11.003434,
+          "shift": [
+            0.5152,
+            -0.5956
+          ]
+        },
+        "reason": "scale 0.9483 x 0.2009 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": null,
+      "match_before": null,
+      "colour": {
+        "applied": false,
+        "reason": "check is off"
+      },
+      "match_after": null,
+      "layers": [
+        "eye_close_r",
+        "eye_close_l"
+      ]
+    },
+    "brow": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.6011,
+        "match": 0.6011,
+        "refine": {
+          "scale": [
+            0.619678,
+            0.036993
+          ],
+          "rotation_deg": -0.880818,
+          "shear_deg": 87.575476,
+          "shift": [
+            243.8582,
+            -14.1168
+          ]
+        },
+        "reason": "scale 0.6197 x 0.0370 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.528874,
+      "match_before": 0.993641,
+      "colour": {
+        "applied": false,
+        "reason": "1258 visible pixels < 2000"
+      },
+      "match_after": 0.985978,
+      "layers": [
+        "brow_r",
+        "brow_l"
+      ]
+    },
+    "hair_front": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 0.8016,
+        "match": 0.8016,
+        "refine": {
+          "scale": [
+            0.999318,
+            1.010057
+          ],
+          "rotation_deg": -0.06487,
+          "shear_deg": 0.009762,
+          "shift": [
+            -0.2039,
+            -1.494
+          ]
+        },
+        "reason": "match gain -3.35 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 0.755418,
+      "match_before": 0.999785,
+      "colour": {
+        "applied": true,
+        "pixels": 213912,
+        "gain": [
+          0.9972,
+          0.9971,
+          0.9968
+        ],
+        "offset": [
+          0.52,
+          0.41,
+          0.38
+        ]
+      },
+      "match_after": 1.0,
+      "layers": [
+        "hair_front"
+      ]
+    },
+    "hat": {
+      "looks": [
+        "default"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1728x2304",
+        "match_resize": 1.0,
+        "match": 1.0,
+        "refine": {
+          "scale": [
+            0.999999,
+            0.999998
+          ],
+          "rotation_deg": 5e-06,
+          "shear_deg": 2.6e-05,
+          "shift": [
+            -0.0001,
+            0.0
+          ]
+        },
+        "reason": "match gain +0.00 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 1.0,
+      "match_before": 1.0,
+      "colour": {
+        "applied": true,
+        "pixels": 175100,
+        "gain": [
+          0.9993,
+          0.9993,
+          0.9993
+        ],
+        "offset": [
+          0.15,
+          0.11,
+          0.09
+        ]
+      },
+      "match_after": 1.0,
+      "layers": [
+        "hat"
+      ]
+    }
+  },
+  "unused_inputs": [
+    "source.png"
+  ]
+}

@@ -1,0 +1,20 @@
+mouth_open    opaque=    7279 bbox=(800,882)-(910,963)
+eye_white     opaque=   30337 bbox=(585,704)-(1112,824)
+eye_iris      opaque=   16115 bbox=(662,705)-(1039,821)
+eye_lash      opaque=   16649 bbox=(532,654)-(1137,827)
+brows         opaque=    1566 bbox=(544,532)-(1090,619)
+body          opaque=  509054 bbox=(501,939)-(1220,2254)
+eye_close     opaque=    7263 bbox=(584,762)-(1113,831)
+jacket_back   opaque=  370286 bbox=(500,1142)-(1222,1832)
+jacket_front  opaque=  224918 bbox=(500,1142)-(1222,1832)
+hat_flap      opaque=   47930 bbox=(1179,540)-(1455,892)
+hat_top       opaque=  223125 bbox=(458,120)-(1361,593)
+hair_front    opaque=  280738 bbox=(339,357)-(1334,930)
+face          opaque=  263915 bbox=(505,423)-(1268,1026)
+hair_back     opaque=  351858 bbox=(339,365)-(1331,850)
+mouth_closed  opaque=     319 bbox=(816,908)-(897,926)
+FAIL: part eye_white: 78.1% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part eye_iris: 78.0% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part brow: 61.4% of its visible pixels match before re-projection (under 80%): generate it again
+{"ok": false, "layers": 20, "looks": {"front": 0.9983}, "flags": [], "warnings": [], "failures": ["part eye_white: 78.1% of its visible pixels match before re-projection (under 80%): generate it again", "part eye_iris: 78.0% of its visible pixels match before re-projection (under 80%): generate it again", "part brow: 61.4% of its visible pixels match before re-projection (under 80%): generate it again"], "report": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/layout/import_report.json"}
+exit=143

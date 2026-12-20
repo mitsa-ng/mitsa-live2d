@@ -1,0 +1,194 @@
+{
+ "disable_modifiers": [
+  "hair",
+  "eye.see-through",
+  "brow.see-through",
+  "mouth.outline"
+ ],
+ "author_axes": [
+  {
+   "summary": "Fringe Sway",
+   "parameter": {
+    "id": "ParamFringeX",
+    "name": "Fringe Sway",
+    "min": -1,
+    "max": 1,
+    "default": 0
+   },
+   "shapes": [
+    {
+     "target": "layer:hair_front",
+     "value": -1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        -0.01,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "target": "layer:hair_front",
+     "value": 1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        0.01,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "summary": "Back Hair Sway",
+   "parameter": {
+    "id": "ParamBackHairX",
+    "name": "Back Hair Sway",
+    "min": -1,
+    "max": 1,
+    "default": 0
+   },
+   "shapes": [
+    {
+     "target": "layer:hair_back",
+     "value": -1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        -0.006,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "target": "layer:hair_back",
+     "value": 1,
+     "operations": [
+      {
+       "type": "translate",
+       "delta": [
+        0.006,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "physics_modifiers": [
+  {
+   "id": "PhysFringe",
+   "name": "Fringe Sway",
+   "layer_ids": [
+    "hair_front"
+   ],
+   "inputs": [
+    {
+     "parameter": "ParamAngleX",
+     "weight": 70,
+     "type": "x"
+    },
+    {
+     "parameter": "ParamAngleZ",
+     "weight": 30,
+     "type": "angle"
+    }
+   ],
+   "outputs": [
+    {
+     "parameter": "ParamFringeX",
+     "vertex": 1,
+     "scale": 1.8
+    }
+   ],
+   "segments": [
+    {
+     "length": 10,
+     "mobility": 0.92,
+     "delay": 0.9,
+     "acceleration": 1.1
+    }
+   ]
+  },
+  {
+   "id": "PhysBackHair",
+   "name": "Back Hair Sway",
+   "layer_ids": [
+    "hair_back"
+   ],
+   "inputs": [
+    {
+     "parameter": "ParamAngleX",
+     "weight": 70,
+     "type": "x"
+    },
+    {
+     "parameter": "ParamAngleZ",
+     "weight": 30,
+     "type": "angle"
+    }
+   ],
+   "outputs": [
+    {
+     "parameter": "ParamBackHairX",
+     "vertex": 1,
+     "scale": 1.6
+    }
+   ],
+   "segments": [
+    {
+     "length": 12,
+     "mobility": 0.94,
+     "delay": 0.88,
+     "acceleration": 1.2
+    }
+   ]
+  }
+ ],
+ "vts_tracking": true,
+ "web_ui": {
+  "title": "mitsa Live2D（三視圖版）",
+  "sliders": true,
+  "camera": true
+ },
+ "bind_to_deformer": [
+  {
+   "deformer_name": "脸变形器",
+   "layer_ids": [
+    "hair_back",
+    "hair_front"
+   ],
+   "space": "canvas"
+  }
+ ],
+ "keyform_applies": [
+  {
+   "op": "delete",
+   "target": "layer:hair_front",
+   "parameter": "ParamAngleX"
+  },
+  {
+   "op": "delete",
+   "target": "layer:hair_front",
+   "parameter": "ParamAngleY"
+  },
+  {
+   "op": "delete",
+   "target": "layer:hair_back",
+   "parameter": "ParamAngleX"
+  },
+  {
+   "op": "delete",
+   "target": "layer:hair_back",
+   "parameter": "ParamAngleY"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-8e436bb3-6002-423e-9ca7-bb6b382ca05d",
+    "parentId": "history-eb4a09ea-74d4-4ac8-a6e0-3103871de45e",
+    "revisionId": "revision-b1599790a2838bdbc2d96cea590aa292e0da204a93c4261d69bb6b73a8fb391c",
+    "snapshotHash": "revision-b1599790a2838bdbc2d96cea590aa292e0da204a93c4261d69bb6b73a8fb391c",
+    "summary": "Updated mesh settings for arm_l_wave",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:27:36.800762Z"
+}

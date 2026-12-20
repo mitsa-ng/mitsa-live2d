@@ -1,0 +1,21 @@
+mouth_open    opaque=    7279 bbox=(800,882)-(910,963)
+eye_iris      opaque=   16115 bbox=(662,705)-(1039,821)
+eye_lash      opaque=   16649 bbox=(532,654)-(1137,827)
+brows         opaque=    1566 bbox=(544,532)-(1090,619)
+eye_white     opaque=   26950 bbox=(589,708)-(1108,820)
+body          opaque=  509054 bbox=(501,939)-(1220,2254)
+eye_close     opaque=    7263 bbox=(584,762)-(1113,831)
+jacket_back   opaque=  370286 bbox=(500,1142)-(1222,1832)
+jacket_front  opaque=  224918 bbox=(500,1142)-(1222,1832)
+hair_front    opaque=  279623 bbox=(339,360)-(1332,930)
+face          opaque=  360497 bbox=(505,397)-(1268,1026)
+hair_back     opaque=  491209 bbox=(339,193)-(1400,830)
+mouth_cover   opaque=    2356 bbox=(809,898)-(909,938)
+mouth_closed  opaque=     409 bbox=(816,907)-(898,927)
+WARNING: unused-input: flap_fill.png
+WARNING: unused-input: hat_flap.png
+WARNING: unused-input: hat_top.png
+FAIL: part eye_white: 77.4% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part eye_iris: 77.9% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part brow: 62.0% of its visible pixels match before re-projection (under 80%): generate it again
+{"ok": false, "layers": 18, "looks": {"front": 0.998}, "flags": ["unused-input: flap_fill.png", "unused-input: hat_flap.png", "unused-input: hat_top.png"], "warnings": [], "failures": ["part eye_white: 77.4% of its visible pixels match before re-projection (under 80%): generate it again", "part eye_iris: 77.9% of its visible pixels match before re-projection (under 80%): generate it again", "part brow: 62.0% of its visible pixels match before re-projection (under 80%): generate it again"], "report": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view_armA/layout/import_report.json"}

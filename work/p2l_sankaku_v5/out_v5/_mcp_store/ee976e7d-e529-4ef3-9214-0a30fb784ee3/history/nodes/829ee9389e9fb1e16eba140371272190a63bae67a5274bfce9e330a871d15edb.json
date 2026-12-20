@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-c50f7ee4-47bb-4a00-9caa-235140b4e88f",
+    "parentId": "history-b26a63c5-6f29-408c-aa7c-8886bf869f39",
+    "revisionId": "revision-5a22b9373f754859d88a59e3950426bb813b0081f7a93b4bd867df2dd8056008",
+    "snapshotHash": "revision-5a22b9373f754859d88a59e3950426bb813b0081f7a93b4bd867df2dd8056008",
+    "summary": "Created parameter ParamWaveSwing",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:08:53.192564Z"
+}

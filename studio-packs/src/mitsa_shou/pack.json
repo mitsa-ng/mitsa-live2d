@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "mitsa_shou",
+  "order": 100,
+  "accent": "#5E7D5A",
+  "assetBase": "./characters/mitsa_shou",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.17,
+      "offsetY": 9
+    }
+  },
+  "license": "All-Rights-Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "Mitsa 捂嘴",
+      "studioTitle": "Mitsa 捂嘴 Studio",
+      "tagline": "画师分层 · 20 件",
+      "featureHint": "蝴蝶结帽、刘海摆动、眨眼与对嘴",
+      "keywords": "mitsa 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Mitsa 摀嘴",
+      "studioTitle": "Mitsa 摀嘴 Studio",
+      "tagline": "畫師分層 · 20 件",
+      "featureHint": "蝴蝶結帽、瀏海擺動、眨眼與對嘴",
+      "keywords": "mitsa 換角色 switch character"
+    },
+    "en": {
+      "name": "Mitsa (hand)",
+      "studioTitle": "Mitsa (hand) Studio",
+      "tagline": "Artist layers · 20 parts",
+      "featureHint": "Bow hat, swaying bangs, blink and lip-sync",
+      "keywords": "mitsa switch character"
+    },
+    "ja": {
+      "name": "Mitsa 口元隠し",
+      "studioTitle": "Mitsa 口元隠し Studio",
+      "tagline": "作者レイヤー · 20パーツ",
+      "featureHint": "リボン帽子、前髪の揺れ、まばたきと口パク",
+      "keywords": "mitsa キャラ切替"
+    },
+    "ko": {
+      "name": "Mitsa 입 가리기",
+      "studioTitle": "Mitsa 입 가리기 Studio",
+      "tagline": "작가 레이어 · 20파츠",
+      "featureHint": "리본 모자, 앞머리 흔들림, 눈 깜빡임과 립싱크",
+      "keywords": "mitsa 캐릭터 전환"
+    }
+  }
+}

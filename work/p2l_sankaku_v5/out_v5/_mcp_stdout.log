@@ -1,0 +1,7 @@
+endpoint http://127.0.0.1:55891/mcp
+token <REDACTED>
+profile core
+store /Users/mac/Movies/L2D/work/p2l_sankaku_v5/out_v5/_mcp_store
+capabilities view_sample_motion=no
+instance gui-24228-1797448116746
+kotlin-logging: initializing... active logger factory: Slf4jLoggerFactory

@@ -1,0 +1,4 @@
+FAIL: part eye_white: 78.1% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part eye_iris: 78.0% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part brow: 61.4% of its visible pixels match before re-projection (under 80%): generate it again
+{"ok": false, "layers": 20, "looks": {"front": 0.9981}, "flags": [], "warnings": [], "failures": ["part eye_white: 78.1% of its visible pixels match before re-projection (under 80%): generate it again", "part eye_iris: 78.0% of its visible pixels match before re-projection (under 80%): generate it again", "part brow: 61.4% of its visible pixels match before re-projection (under 80%): generate it again"], "report": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/layout/import_report.json"}

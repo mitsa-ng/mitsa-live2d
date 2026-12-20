@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "mitsa",
+  "order": 99,
+  "accent": "#5E7D5A",
+  "assetBase": "./characters/mitsa",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.17,
+      "offsetY": 9
+    }
+  },
+  "license": "All-Rights-Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "Mitsa",
+      "studioTitle": "Mitsa Studio",
+      "tagline": "原画切层 · 16 件",
+      "featureHint": "蝴蝶结帽、刘海摆动、眨眼与对嘴",
+      "keywords": "mitsa 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Mitsa",
+      "studioTitle": "Mitsa Studio",
+      "tagline": "原畫切層 · 16 件",
+      "featureHint": "蝴蝶結帽、瀏海擺動、眨眼與對嘴",
+      "keywords": "mitsa 換角色 switch character"
+    },
+    "en": {
+      "name": "Mitsa",
+      "studioTitle": "Mitsa Studio",
+      "tagline": "Sheet-sliced · 16 parts",
+      "featureHint": "Bow hat, swaying bangs, blink and lip-sync",
+      "keywords": "mitsa switch character"
+    },
+    "ja": {
+      "name": "Mitsa",
+      "studioTitle": "Mitsa Studio",
+      "tagline": "原画スライス · 16パーツ",
+      "featureHint": "リボン帽子、前髪の揺れ、まばたきと口パク",
+      "keywords": "mitsa キャラ切替"
+    },
+    "ko": {
+      "name": "Mitsa",
+      "studioTitle": "Mitsa Studio",
+      "tagline": "원화 슬라이스 · 16파츠",
+      "featureHint": "리본 모자, 앞머리 흔들림, 눈 깜빡임과 립싱크",
+      "keywords": "mitsa 캐릭터 전환"
+    }
+  }
+}

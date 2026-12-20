@@ -1,0 +1,757 @@
+mouth_open    opaque=    7279 bbox=(800,882)-(910,963)
+hair_back     opaque=  526682 bbox=(339,193)-(1362,880)
+body          opaque=  502595 bbox=(501,1012)-(1220,2254)
+face          opaque=  457769 bbox=(505,242)-(1268,1026)
+eye_white     opaque=   30337 bbox=(585,704)-(1112,824)
+eye_iris      opaque=   16115 bbox=(662,705)-(1039,821)
+eye_lash      opaque=   16649 bbox=(532,654)-(1137,827)
+brows         opaque=    1566 bbox=(544,532)-(1090,619)
+eye_close     opaque=    7263 bbox=(584,762)-(1113,831)
+jacket_back   opaque=  370286 bbox=(500,1142)-(1222,1832)
+jacket_front  opaque=  224918 bbox=(500,1142)-(1222,1832)
+hat_top       opaque=  223725 bbox=(458,120)-(1363,599)
+hat_flap      opaque=   47930 bbox=(1179,540)-(1455,892)
+hair_front    opaque=  297871 bbox=(339,322)-(1372,930)
+mouth_closed  opaque=     319 bbox=(816,908)-(897,926)
+FAIL: part eye_white: 78.1% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part eye_iris: 78.0% of its visible pixels match before re-projection (under 80%): generate it again
+FAIL: part brow: 61.4% of its visible pixels match before re-projection (under 80%): generate it again
+{"ok": false, "layers": 20, "looks": {"front": 0.9981}, "flags": [], "warnings": [], "failures": ["part eye_white: 78.1% of its visible pixels match before re-projection (under 80%): generate it again", "part eye_iris: 78.0% of its visible pixels match before re-projection (under 80%): generate it again", "part brow: 61.4% of its visible pixels match before re-projection (under 80%): generate it again"], "report": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/layout/import_report.json"}
+{
+  "name": "mitsa_3view",
+  "elapsed_total_s": 158.53,
+  "requested_app_version": "3.14.0",
+  "post_rig_summary": {
+    "rebound": 2,
+    "keyforms": 0,
+    "warnings": []
+  },
+  "exports": {
+    "moc3": {
+      "ok": true,
+      "result": {
+        "state": "962b9476-127d-47d1-b1b0-b00a4bb7d534:1:10",
+        "revision": "revision-7f994e74332a08208fc592e26412d097932b5d6e2bf15868d1b34755e357989d",
+        "target": "moc3",
+        "compiler": "3.14.0",
+        "directory": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_moc3",
+        "files": [
+          "layout.moc3",
+          "layout.cdi3.json",
+          "layout.4096/texture_00.png",
+          "layout.physics3.json",
+          "layout.modifier_6d3236.motion3.json",
+          "layout.modifier_6d3237.motion3.json",
+          "layout.modifier_6d3238.motion3.json",
+          "layout.modifier_6d3239.motion3.json",
+          "layout.modifier_6d3330.motion3.json",
+          "layout.smile.exp3.json",
+          "layout.sad.exp3.json",
+          "layout.angry.exp3.json",
+          "layout.surprised.exp3.json",
+          "layout.shy.exp3.json",
+          "layout.sleepy.exp3.json",
+          "layout.model3.json"
+        ],
+        "losses": [
+          {
+            "object": "ArtMeshEyebrowL",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyebrowR",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyelashL",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyelashR",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyewhiteL",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyewhiteR",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f31",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_1_c19d92bf29 with sidecars updated"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f32",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_2_c6b98a3939 with sidecars updated"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f33",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_3_56216acc71 with sidecars updated"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f59",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_Y_605ffc5edc with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f706172743a50617274486561644163636573736f72696573",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Part ID exceeds 63 bytes; shortened deterministically to m1_shared_part_PartHeadAccessories_74b056515c with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795859",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBodyXY_5a39a52aab with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64794c65616e",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBodyLean_3491fb60af with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795a427265617468",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBodyZBreath_128a80aca8 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164526f746174696f6e",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHeadRotation_a5567045b6 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164436f6e7461696e6572",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHeadContainer_8088675241 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e74466f6c6c6f77",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairFrontFollow_8e3d225c12 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e7450687973696373",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairFrontPhysics_11dbd66486 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformFaceNinePose_1b77b0c597 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7773",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBrows_f7f31c630f with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7753686170654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBrowShapeL_24ebe96488 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f77536861706552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBrowShapeR_438682f746 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796573",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyes_03a9459cd1 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796553686170654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeShapeL_698e4f851d with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4972697350726573657276654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformIrisPreserveL_e363b0b63d with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796547617a654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeGazeL_b266c35922 with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579656c6173684c5f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyelashL_Shape0_7664694db6 with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d65736845796577686974654c5f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyewhiteL_Shape0_1abc75bc1f with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d457965536861706552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeShapeR_e62ed626b8 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d49726973507265736572766552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformIrisPreserveR_925be781bd with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796547617a6552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeGazeR_8d8b74d9bb with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579656c617368525f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyelashR_Shape0_da564b68a6 with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579657768697465525f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyewhiteR_Shape0_91510550e5 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4d6f7574685368617065426f7468",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformMouthShapeBoth_9bdd7d1ba7 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d46616365436f6e746f7572",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformFaceContour_ea21888514 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d486169724261636b466f6c6c6f77",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairBackFollow_e25cb6187f with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d486169724261636b50687973696373",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairBackPhysics_4ef08698ea with sidecars updated"
+          }
+        ]
+      }
+    },
+    "vtube-studio": {
+      "ok": true,
+      "result": {
+        "state": "962b9476-127d-47d1-b1b0-b00a4bb7d534:1:10",
+        "revision": "revision-7f994e74332a08208fc592e26412d097932b5d6e2bf15868d1b34755e357989d",
+        "target": "vtube-studio",
+        "compiler": "3.14.0",
+        "directory": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_vtube-studio",
+        "files": [
+          "layout.moc3",
+          "layout.cdi3.json",
+          "layout.4096/texture_00.png",
+          "layout.physics3.json",
+          "layout.modifier_6d3236.motion3.json",
+          "layout.modifier_6d3237.motion3.json",
+          "layout.modifier_6d3238.motion3.json",
+          "layout.modifier_6d3239.motion3.json",
+          "layout.modifier_6d3330.motion3.json",
+          "layout.smile.exp3.json",
+          "layout.sad.exp3.json",
+          "layout.angry.exp3.json",
+          "layout.surprised.exp3.json",
+          "layout.shy.exp3.json",
+          "layout.sleepy.exp3.json",
+          "layout.model3.json",
+          "layout.icon.png",
+          "layout.vtube.json"
+        ],
+        "losses": [
+          {
+            "object": "ArtMeshEyebrowL",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyebrowR",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyelashL",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyelashR",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyewhiteL",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "ArtMeshEyewhiteR",
+            "feature": "parameter_grid",
+            "handling": "approximated",
+            "note": "4-axis keyform grid exceeds the target's 3 axes"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f31",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_1_c19d92bf29 with sidecars updated"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f32",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_2_c6b98a3939 with sidecars updated"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f33",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_3_56216acc71 with sidecars updated"
+          },
+          {
+            "object": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f59",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Parameter ID exceeds 63 bytes; shortened deterministically to m31_simulation_ParamSimpresettop_Y_605ffc5edc with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f706172743a50617274486561644163636573736f72696573",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Part ID exceeds 63 bytes; shortened deterministically to m1_shared_part_PartHeadAccessories_74b056515c with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795859",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBodyXY_5a39a52aab with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64794c65616e",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBodyLean_3491fb60af with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795a427265617468",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBodyZBreath_128a80aca8 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164526f746174696f6e",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHeadRotation_a5567045b6 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164436f6e7461696e6572",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHeadContainer_8088675241 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e74466f6c6c6f77",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairFrontFollow_8e3d225c12 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e7450687973696373",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairFrontPhysics_11dbd66486 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformFaceNinePose_1b77b0c597 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7773",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBrows_f7f31c630f with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7753686170654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBrowShapeL_24ebe96488 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f77536861706552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformBrowShapeR_438682f746 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796573",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyes_03a9459cd1 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796553686170654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeShapeL_698e4f851d with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4972697350726573657276654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformIrisPreserveL_e363b0b63d with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796547617a654c",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeGazeL_b266c35922 with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579656c6173684c5f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyelashL_Shape0_7664694db6 with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d65736845796577686974654c5f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyewhiteL_Shape0_1abc75bc1f with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d457965536861706552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeShapeR_e62ed626b8 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d49726973507265736572766552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformIrisPreserveR_925be781bd with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796547617a6552",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformEyeGazeR_8d8b74d9bb with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579656c617368525f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyelashR_Shape0_da564b68a6 with sidecars updated"
+          },
+          {
+            "object": "modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579657768697465525f536861706530",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m15_shared_deformer_ArtMeshEyewhiteR_Shape0_91510550e5 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d4d6f7574685368617065426f7468",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformMouthShapeBoth_9bdd7d1ba7 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d46616365436f6e746f7572",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformFaceContour_ea21888514 with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d486169724261636b466f6c6c6f77",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairBackFollow_e25cb6187f with sidecars updated"
+          },
+          {
+            "object": "modifier:m1:7368617265642f6465666f726d65723a4465666f726d486169724261636b50687973696373",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Deformer ID exceeds 63 bytes; shortened deterministically to m1_shared_deformer_DeformHairBackPhysics_4ef08698ea with sidecars updated"
+          },
+          {
+            "object": "*",
+            "feature": "structure",
+            "handling": "approximated",
+            "note": "Face tracking mapping covers: 21 of 59"
+          }
+        ]
+      }
+    },
+    "web": {
+      "ok": true,
+      "result": {
+        "state": "962b9476-127d-47d1-b1b0-b00a4bb7d534:1:10",
+        "revision": "revision-7f994e74332a08208fc592e26412d097932b5d6e2bf15868d1b34755e357989d",
+        "target": "web",
+        "compiler": "3.14.0",
+        "directory": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_web",
+        "files": [
+          "index.html",
+          "p2l.js",
+          "p2l_runtime.wasm",
+          "layout.p2lrt"
+        ],
+        "losses": []
+      }
+    },
+    "gif": {
+      "ok": true,
+      "result": {
+        "state": "962b9476-127d-47d1-b1b0-b00a4bb7d534:1:10",
+        "revision": "revision-7f994e74332a08208fc592e26412d097932b5d6e2bf15868d1b34755e357989d",
+        "target": "gif",
+        "compiler": "3.14.0",
+        "directory": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_gif",
+        "files": [
+          "layout.gif"
+        ],
+        "losses": [
+          {
+            "object": "*",
+            "feature": "structure",
+            "handling": "baked",
+            "note": "Rendered to pixels; deformers, parameters and meshes are not kept"
+          },
+          {
+            "object": "*",
+            "feature": "texture_size",
+            "handling": "approximated",
+            "note": "GIF holds 256 colors and 1-bit transparency"
+          }
+        ]
+      }
+    }
+  },
+  "export_losses": {
+    "total_dropped": 0,
+    "deformer_id_warnings": 0,
+    "total_approximated": 76,
+    "by_target": {
+      "moc3": {
+        "dropped": 0,
+        "approximated": 37,
+        "dropped_items": []
+      },
+      "vtube-studio": {
+        "dropped": 0,
+        "approximated": 38,
+        "dropped_items": []
+      },
+      "web": {
+        "dropped": 0,
+        "approximated": 0,
+        "dropped_items": []
+      },
+      "gif": {
+        "dropped": 0,
+        "approximated": 1,
+        "dropped_items": []
+      }
+    }
+  },
+  "moc3_validation": {
+    "dir": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_moc3",
+    "ok": true,
+    "files": [
+      "layout.4096/texture_00.png",
+      "layout.angry.exp3.json",
+      "layout.cdi3.json",
+      "layout.moc3",
+      "layout.moc3.report.json",
+      "layout.model3.json",
+      "layout.modifier_6d3236.motion3.json",
+      "layout.modifier_6d3237.motion3.json",
+      "layout.modifier_6d3238.motion3.json",
+      "layout.modifier_6d3239.motion3.json",
+      "layout.modifier_6d3330.motion3.json",
+      "layout.physics3.json",
+      "layout.sad.exp3.json",
+      "layout.shy.exp3.json",
+      "layout.sleepy.exp3.json",
+      "layout.smile.exp3.json",
+      "layout.surprised.exp3.json"
+    ],
+    "moc3": {
+      "path": "layout.moc3",
+      "bytes": 2504256,
+      "magic": "MOC3",
+      "version": 5,
+      "big_endian": false,
+      "header_ok": true
+    },
+    "model3": {
+      "path": "layout.model3.json",
+      "version": 3,
+      "moc": "layout.moc3",
+      "textures": [
+        "layout.4096/texture_00.png"
+      ],
+      "physics": "layout.physics3.json",
+      "display_info": "layout.cdi3.json",
+      "expressions": [
+        "微笑",
+        "悲伤",
+        "生气",
+        "惊讶",
+        "害羞",
+        "困倦"
+      ],
+      "motions": {
+        "Idle": 1,
+        "Blink": 1,
+        "Nod": 1,
+        "Shake": 1,
+        "Talk": 1
+      },
+      "groups": [
+        "EyeBlink",
+        "LipSync"
+      ],
+      "missing_files": [],
+      "missing_groups": [],
+      "empty_groups": []
+    },
+    "physics_unmatched_outputs": [],
+    "issues": [],
+    "warnings": []
+  },
+  "vts_validation": {
+    "dir": "/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_vtube-studio",
+    "ok": true,
+    "files": [
+      "layout.4096/texture_00.png",
+      "layout.angry.exp3.json",
+      "layout.cdi3.json",
+      "layout.icon.png",
+      "layout.moc3",
+      "layout.model3.json",
+      "layout.modifier_6d3236.motion3.json",
+      "layout.modifier_6d3237.motion3.json",
+      "layout.modifier_6d3238.motion3.json",
+      "layout.modifier_6d3239.motion3.json",
+      "layout.modifier_6d3330.motion3.json",
+      "layout.physics3.json",
+      "layout.sad.exp3.json",
+      "layout.shy.exp3.json",
+      "layout.sleepy.exp3.json",
+      "layout.smile.exp3.json",
+      "layout.surprised.exp3.json",
+      "layout.vtube-studio.report.json",
+      "layout.vtube.json"
+    ],
+    "moc3": {
+      "path": "layout.moc3",
+      "bytes": 2504256,
+      "magic": "MOC3",
+      "version": 5,
+      "big_endian": false,
+      "header_ok": true
+    },
+    "model3": {
+      "path": "layout.model3.json",
+      "version": 3,
+      "moc": "layout.moc3",
+      "textures": [
+        "layout.4096/texture_00.png"
+      ],
+      "physics": "layout.physics3.json",
+      "display_info": "layout.cdi3.json",
+      "expressions": [
+        "微笑",
+        "悲伤",
+        "生气",
+        "惊讶",
+        "害羞",
+        "困倦"
+      ],
+      "motions": {
+        "Idle": 1,
+        "Blink": 1,
+        "Nod": 1,
+        "Shake": 1,
+        "Talk": 1
+      },
+      "groups": [
+        "EyeBlink",
+        "LipSync"
+      ],
+      "missing_files": [],
+      "missing_groups": [],
+      "empty_groups": []
+    },
+    "physics_unmatched_outputs": [],
+    "issues": [],
+    "warnings": [],
+    "vtube_json": "layout.vtube.json",
+    "added_mappings": [
+      "ParamA",
+      "ParamI",
+      "ParamU",
+      "ParamE",
+      "ParamO"
+    ]
+  }
+}
+/Users/mac/Movies/L2D/work/p2l_mitsa_3view/out_v2/export_vtube-studio/layout.vtube.json mitsa 三視圖版 584eec2fecc33d1a28340ac0c72015d6

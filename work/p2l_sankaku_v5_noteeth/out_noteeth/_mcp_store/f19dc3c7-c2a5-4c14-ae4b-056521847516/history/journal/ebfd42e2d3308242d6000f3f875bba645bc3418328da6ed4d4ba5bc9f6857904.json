@@ -1,0 +1,1 @@
+[{"op":"structure","edits":[{"action":"create","kind":"parameter","id":"ParamWave","name":"揮手 舉起","min":0.0,"max":1.0,"default":0.0,"parameter_kind":"NORMAL","repeat":false}]}]

@@ -1,0 +1,140 @@
+"""Gemini part JPEGs (pure-blue bg) -> registered-size RGBA parts in nb3_raw/, plus source_rgba.png.
+
+Usage: python3 -I prep.py   (run from anywhere; paths are relative to this file)
+Local splits the drawings need: jacket -> front/back, hat -> top/flap, closed mouth from the source.
+"""
+from pathlib import Path
+import numpy as np
+from PIL import Image
+from scipy import ndimage
+
+ROOT = Path(__file__).resolve().parent
+RAW = ROOT / "nb3_raw"
+RAW.mkdir(exist_ok=True)
+SRC = Image.open(ROOT / "source.png").convert("RGB")
+W, H = SRC.size
+
+
+def key(im: Image.Image) -> np.ndarray:
+    """RGB on #0000FF -> float RGBA array (0..255) at the source canvas size."""
+    rgb = np.asarray(im.convert("RGB").resize((W, H), Image.LANCZOS), float)
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    alpha = 1 - np.clip((b - np.maximum(r, g) - 40) / 110, 0, 1)   # bg blueness ~255, character <= ~20
+    lab, n = ndimage.label(alpha > 0.5)
+    if n:
+        area = ndimage.sum(np.ones_like(lab), lab, range(1, n + 1))
+        alpha[np.isin(lab, 1 + np.where(area < 60)[0])] = 0          # JPEG noise islands
+    alpha[alpha < 0.04] = 0
+    out = rgb.copy()
+    out[..., 2] = np.where(alpha < 1, np.minimum(b, np.maximum(r, g)), b)   # despill the blue fringe
+    return np.dstack([out, alpha * 255])
+
+
+def save(name: str, rgba: np.ndarray, clip: bool = True) -> None:
+    if clip:                       # a pixel outside the source silhouette is visible and wrong at rest
+        rgba = rgba.copy()
+        rgba[..., 3] *= SIL
+    a = rgba[..., 3] > 127
+    assert a.sum() > 50, f"{name}: empty part"
+    ys, xs = np.where(a)
+    Image.fromarray(rgba.round().clip(0, 255).astype(np.uint8), "RGBA").save(RAW / f"{name}.png")
+    print(f"{name:13s} opaque={a.sum():8d} bbox=({xs.min()},{ys.min()})-({xs.max()},{ys.max()})")
+
+
+def drop_crumbs(rgba: np.ndarray) -> np.ndarray:
+    """Cutting hair under the cap leaves stray outline islands; on head turns they float beside the cap."""
+    lab, n = ndimage.label(rgba[..., 3] > 40)
+    if n > 1:
+        area = ndimage.sum(np.ones_like(lab), lab, range(1, n + 1))
+        rgba[np.isin(lab, 1 + np.where(area < 0.02 * area.max())[0]), 3] = 0
+    return rgba
+
+
+def part(name: str) -> np.ndarray:
+    return key(Image.open(ROOT / "gemini" / f"{name}.jpg"))
+
+
+src = key(SRC)
+SIL = ndimage.binary_dilation(src[..., 3] > 127, iterations=3)
+Image.fromarray(src.round().astype(np.uint8), "RGBA").save(ROOT / "source_rgba.png")
+sr, sg, sb = src[..., 0], src[..., 1], src[..., 2]
+
+save("mouth_open", part("mouth_open"), clip=False)
+for name in ("eye_white", "eye_iris", "eye_lash", "brows"):
+    save(name, part(name))
+
+# Body: Gemini stopped the neck right under the chin, so a head tilt opened a gap. Extrude its top rows upward.
+body = part("body")
+cols = np.where(body[1040, :, 3] > 127)[0]
+cols = cols[(cols > 780) & (cols < 960)]                              # the neck, not the shoulders
+x0, x1 = cols.min(), cols.max() + 1
+top_y = int(np.where((body[:, x0:x1, 3] > 127).mean(axis=1) > 0.9)[0].min())
+body[top_y - 80:top_y + 10, x0:x1] = body[top_y + 10:top_y + 16, x0:x1].mean(axis=0)[None]   # below the keyed fringe
+save("body", body, clip=False)                                        # hidden behind the face at rest
+save("eye_close", part("eye_closed"), clip=False)
+
+# Jacket: Gemini drew the inside lining too. The whole jacket goes behind the body; the copy in front
+# of the body keeps only what the source shows as jacket (not shirt / tie / shorts / skin).
+jacket = part("jacket")
+save("jacket_back", jacket)
+not_jacket = ndimage.binary_opening((sr - sg > 12) & (src[..., 3] > 127), iterations=2)   # warm colours
+not_jacket = ndimage.binary_dilation(not_jacket, iterations=2)
+front = jacket.copy()
+front[..., 3] *= ~not_jacket
+# dark shirt/belt outlines are not "warm", so thin lining slivers survive the cut: an opening drops them
+solid = ndimage.binary_opening(front[..., 3] > 127, iterations=5)
+front[..., 3] *= ndimage.binary_dilation(solid, iterations=2)
+save("jacket_front", front)
+
+# Hat: the flap hangs behind the ear and side locks, the crown and band sit on top of the bangs.
+hat = part("hat")
+yy, xx = np.mgrid[0:H, 0:W]
+# crown/flap boundary (source px, read off a gridded close-up): under the band's diagonal tail, then up
+# along the inner edge of the brim, so the whole band and strap stay on the crown
+by = np.interp(xx, [1100, 1330, 1345, 1470], [700, 690, 600, 560])
+flap = (xx >= 1100) & (yy >= by)
+crown = (hat[..., 3] > 127) & ~flap
+top, back = hat.copy(), hat.copy()
+top[flap, 3] = 0
+# flap keeps a 90 px tuck under the crown (no gap on turns), well inside the crown so no corner shows,
+# painted plain fabric: band or strap pixels there read as a doubled band when the two slide apart
+tuck = ~flap & (yy >= by - 90) & (xx >= 1100) & ndimage.binary_erosion(crown, iterations=25)
+back[~(flap | tuck), 3] = 0
+fabric = flap & (back[..., 3] > 250) & (yy >= by + 40) & (back[..., :3].mean(axis=2) > 120)
+back[tuck, :3] = np.median(back[fabric, :3], axis=0)
+save("hat_flap", back)
+
+save("hat_top", top)   # hard cut: crown and flap tile exactly at rest, the plain tuck fills the seam on turns
+
+# Bangs: Gemini continued the roots far up under the cap; on head turns they poked out past the crown.
+hf = part("hair_front")
+cap = (top[..., 3] > 127) | (back[..., 3] > 127)                     # crown and flap
+hf[..., 3] *= ~ndimage.binary_erosion(cap, iterations=20)
+save("hair_front", drop_crumbs(hf))
+
+# Face: the bald scalp showed as a pale patch when the bangs slid on a head turn. On the crown and the
+# temples keep only a 25 px tuck of skin under the hair and cap, so sliding hair shows the back hair there.
+# The forehead and eye area under the bangs stay: the bangs sway over them.
+face = part("face")
+cover = (hf[..., 3] > 127) | (hat[..., 3] > 127)
+scalp = (yy < 600) | (((xx > 1150) | (xx < 560)) & (yy < 740))
+face[..., 3] *= ~(ndimage.binary_erosion(cover, iterations=25) & scalp)
+save("face", face)
+
+# Back hair only fills behind the head on turns: nothing below the ear line (it slid out under the chin
+# like a beard), and from the ears down nothing wider than the head itself (no flat cut edge showing).
+hb = part("hair_back")
+head = ndimage.binary_dilation(part("face")[..., 3] > 127, iterations=10) | (back[..., 3] > 127)   # face or under the flap
+hb[..., 3] *= np.clip((880 - yy) / 60, 0, 1) * np.where(yy > 760, head, 1)   # soft bottom, no flat cut edge
+# The cap and the back hair ride the same face deformer, so the back hair stays under the cap and fills
+# behind it when the cap lifts. It only must not reach past the head's rest outline, or it pokes out on turns.
+hb[..., 3] *= ndimage.binary_erosion((src[..., 3] > 127) & (yy < 1000), iterations=12)
+save("hair_back", drop_crumbs(hb))
+
+# Closed mouth: the dark stroke of the source inside the mouth box (the face part has no mouth).
+box = np.zeros((H, W), bool)
+box[895:950, 790:930] = True
+luma = 0.299 * sr + 0.587 * sg + 0.114 * sb
+mouth = src.copy()
+mouth[..., 3] = np.where(box, np.clip((150 - luma) / 60, 0, 1) * 255, 0)
+save("mouth_closed", mouth)

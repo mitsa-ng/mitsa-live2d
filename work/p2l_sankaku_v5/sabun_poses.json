@@ -1,0 +1,42 @@
+{
+  "viewport": {
+    "left": 480,
+    "top": 180,
+    "width": 920,
+    "height": 1220
+  },
+  "columns": 2,
+  "poses": [
+    {
+      "ParamWave": 0.0,
+      "ParamWaveSwing": 0.0
+    },
+    {
+      "ParamWave": 1.0,
+      "ParamWaveSwing": -1.0,
+      "ParamAngleZ": 6.0,
+      "ParamEyeLSmile": 0.85,
+      "ParamEyeRSmile": 0.85,
+      "ParamMouthForm": 0.9,
+      "ParamMouthOpenY": 0.35
+    },
+    {
+      "ParamWave": 1.0,
+      "ParamWaveSwing": 0.0,
+      "ParamAngleZ": 8.0,
+      "ParamEyeLSmile": 0.85,
+      "ParamEyeRSmile": 0.85,
+      "ParamMouthForm": 0.9,
+      "ParamMouthOpenY": 0.4
+    },
+    {
+      "ParamWave": 1.0,
+      "ParamWaveSwing": 1.0,
+      "ParamAngleZ": 9.0,
+      "ParamEyeLSmile": 0.85,
+      "ParamEyeRSmile": 0.85,
+      "ParamMouthForm": 0.9,
+      "ParamMouthOpenY": 0.35
+    }
+  ]
+}

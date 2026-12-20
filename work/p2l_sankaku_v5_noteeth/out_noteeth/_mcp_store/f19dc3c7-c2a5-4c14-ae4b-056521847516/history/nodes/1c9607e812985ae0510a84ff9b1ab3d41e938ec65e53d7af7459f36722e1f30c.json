@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-ed5f91f1-944c-478f-af1c-422dddf1e602",
+    "parentId": "history-3a6e3caf-1cdc-4d5b-a371-c99c6f30b3a9",
+    "revisionId": "revision-1e1b3852b4e5e110febe79c35262db7cd0dd47feafbd6da8b6adb459bd26b63f",
+    "snapshotHash": "revision-1e1b3852b4e5e110febe79c35262db7cd0dd47feafbd6da8b6adb459bd26b63f",
+    "summary": "Rebuilt mesh of hair_gather",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:27:38.511640Z"
+}

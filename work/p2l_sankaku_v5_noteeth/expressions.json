@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exp_wink",
+    "name": "Wink (眨眼)",
+    "entries": [
+      { "parameter": "ParamEyeLOpen", "value": 0.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeLSmile", "value": 1.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthForm", "value": 1.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthOpenY", "value": 0.65, "blend": "OVERWRITE" }
+    ]
+  },
+  {
+    "id": "exp_tease",
+    "name": "Tease (壞笑)",
+    "entries": [
+      { "parameter": "ParamEyeLOpen", "value": 0.72, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeROpen", "value": 0.72, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeBallX", "value": 0.35, "blend": "OVERWRITE" },
+      { "parameter": "ParamBrowLY", "value": -0.25, "blend": "OVERWRITE" },
+      { "parameter": "ParamBrowRY", "value": 0.25, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthForm", "value": 1.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthOpenY", "value": 0.25, "blend": "OVERWRITE" }
+    ]
+  },
+  {
+    "id": "exp_cool",
+    "name": "Cool (冷淡斜視)",
+    "entries": [
+      { "parameter": "ParamEyeLOpen", "value": 0.65, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeROpen", "value": 0.65, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeBallX", "value": -0.45, "blend": "OVERWRITE" },
+      { "parameter": "ParamBrowLY", "value": -0.4, "blend": "OVERWRITE" },
+      { "parameter": "ParamBrowRY", "value": -0.4, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthForm", "value": -0.6, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthOpenY", "value": 0.0, "blend": "OVERWRITE" }
+    ]
+  },
+  {
+    "id": "exp_smile",
+    "name": "Smile (開心微笑)",
+    "entries": [
+      { "parameter": "ParamEyeLOpen", "value": 0.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeROpen", "value": 0.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeLSmile", "value": 1.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamEyeRSmile", "value": 1.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthForm", "value": 1.0, "blend": "OVERWRITE" },
+      { "parameter": "ParamMouthOpenY", "value": 0.8, "blend": "OVERWRITE" }
+    ]
+  }
+]

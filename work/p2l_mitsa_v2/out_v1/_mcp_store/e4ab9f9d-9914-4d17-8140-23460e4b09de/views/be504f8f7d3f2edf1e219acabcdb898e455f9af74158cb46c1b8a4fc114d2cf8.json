@@ -1,0 +1,24 @@
+{
+    "version": 1,
+    "viewId": "view-d1f33e0d900b2155",
+    "coordinateSpace": "canvas_top_left_y_down",
+    "pixelWidth": 533,
+    "pixelHeight": 355,
+    "canvasWidth": 1728.0,
+    "canvasHeight": 2304.0,
+    "requestedViewRect": {
+        "left": 345.6,
+        "top": 46.08,
+        "right": 1382.4,
+        "bottom": 737.28
+    },
+    "viewRect": {
+        "left": 345.59998,
+        "top": 46.404205,
+        "right": 1382.4,
+        "bottom": 736.9558
+    },
+    "focusLayerIds": [],
+    "canvasUnitsPerPixelX": 1.9452158,
+    "canvasUnitsPerPixelY": 1.9452158
+}

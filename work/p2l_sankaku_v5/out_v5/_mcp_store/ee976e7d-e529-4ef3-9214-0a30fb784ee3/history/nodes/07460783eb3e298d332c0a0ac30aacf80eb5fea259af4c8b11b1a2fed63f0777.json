@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-9442d5e4-c07f-4cb9-b60a-92b3f0f19894",
+    "parentId": "history-f533576d-0360-4270-a0b8-11c2340dd306",
+    "revisionId": "revision-249c7c16b7c9b3f02151295f13bbaaf67d1afb0d3549c898f4471a8baf8e5af2",
+    "snapshotHash": "revision-249c7c16b7c9b3f02151295f13bbaaf67d1afb0d3549c898f4471a8baf8e5af2",
+    "summary": "Replace the expression with this ID, or append it",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:08:51.998511Z"
+}

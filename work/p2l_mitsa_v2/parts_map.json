@@ -1,0 +1,22 @@
+{
+  "format": "l2d-nb3-parts",
+  "version": 1,
+  "name": "mitsa_v2",
+  "canvas": "default",
+  "looks": {
+    "default": { "source": "raw_rgba/source.png", "switch_id": 0 }
+  },
+  "parts": [
+    { "input": "hair_back.png", "id": "hair_back", "group": "body/hair", "tags": ["hair", "back"] },
+    { "input": "body_clothes.png", "id": "body_clothes", "group": "body", "tags": ["clothes"] },
+    { "input": "face_base.png", "id": "face_base", "group": "head/face", "tags": ["face"] },
+    { "input": "mouth_open.png", "id": "mouth_open", "group": "head/face", "tags": ["mouth", "open"], "check": false, "reproject": false },
+    { "input": "eye_white.png", "id": "eye_white", "group": "head/eyes", "tags": ["eye", "white"], "split": "lr" },
+    { "input": "eye_iris.png", "id": "eye_iris", "group": "head/eyes", "tags": ["eye", "iris"], "split": "lr" },
+    { "input": "eye_lash.png", "id": "eye_lash", "group": "head/eyes", "tags": ["eye", "lash", "upper"], "split": "lr" },
+    { "input": "eye_close.png", "id": "eye_close", "group": "head/eyes", "tags": ["eye", "close"], "split": "lr", "check": false, "reproject": false },
+    { "input": "brows.png", "id": "brow", "group": "head/eyes", "tags": ["brow"], "split": "lr" },
+    { "input": "hair_front.png", "id": "hair_front", "group": "head/hair", "tags": ["hair", "front"] },
+    { "input": "hat.png", "id": "hat", "group": "head/hat", "tags": ["headwear"] }
+  ]
+}

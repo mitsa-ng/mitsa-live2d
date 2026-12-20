@@ -1,0 +1,41 @@
+[
+ {
+  "ParamAngleX": -30,
+  "ParamAngleY": 20
+ },
+ {
+  "ParamAngleX": 30,
+  "ParamAngleY": 20
+ },
+ {
+  "ParamAngleX": -30,
+  "ParamAngleY": -20
+ },
+ {
+  "ParamAngleX": 30,
+  "ParamAngleY": -20
+ },
+ {
+  "ParamAngleZ": -30,
+  "ParamMouthOpenY": 1
+ },
+ {
+  "ParamAngleZ": 30,
+  "ParamBodyAngleX": 10,
+  "ParamEyeLOpen": 0,
+  "ParamEyeROpen": 0
+ },
+ {
+  "ParamAngleY": -20
+ },
+ {
+  "ParamAngleX": 15,
+  "ParamMouthOpenY": 0.5,
+  "ParamEyeBallX": 1
+ },
+ {
+  "ParamAngleX": -15,
+  "ParamAngleY": 20,
+  "ParamEyeBallY": 1
+ }
+]

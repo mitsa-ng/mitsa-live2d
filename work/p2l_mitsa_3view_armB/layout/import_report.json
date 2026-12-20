@@ -1,0 +1,713 @@
+{
+  "name": "mitsa",
+  "canvas": [
+    1752,
+    2336
+  ],
+  "ok": false,
+  "failures": [
+    "part eye_white: 77.4% of its visible pixels match before re-projection (under 80%): generate it again",
+    "part eye_iris: 77.9% of its visible pixels match before re-projection (under 80%): generate it again",
+    "part brow: 62.0% of its visible pixels match before re-projection (under 80%): generate it again"
+  ],
+  "flags": [
+    "unused-input: flap_fill.png"
+  ],
+  "warnings": [],
+  "thresholds": {
+    "min_look_iou": 0.98,
+    "min_part_match": 0.8
+  },
+  "midline_x": 887.0,
+  "looks": {
+    "front": {
+      "iou": 0.998091,
+      "parts": 12
+    }
+  },
+  "parts": {
+    "jacket_back": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.5905,
+        "match": 0.5905,
+        "refine": {
+          "scale": [
+            0.999759,
+            0.999296
+          ],
+          "rotation_deg": 0.000541,
+          "shear_deg": -0.001997,
+          "shift": [
+            -0.0395,
+            -0.2261
+          ]
+        },
+        "reason": "match gain -0.30 points is under 0.5"
+      },
+      "flags": [
+        "tiny-visible"
+      ],
+      "visible_fraction": 0.0,
+      "match_before": null,
+      "colour": {
+        "applied": false,
+        "reason": "0 visible pixels < 2000"
+      },
+      "match_after": null,
+      "layers": [
+        "jacket_back"
+      ]
+    },
+    "hair_back": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.1872,
+        "match": 0.1872,
+        "refine": null,
+        "reason": "ECC did not converge"
+      },
+      "flags": [
+        "tiny-visible"
+      ],
+      "visible_fraction": 0.0,
+      "match_before": null,
+      "colour": {
+        "applied": false,
+        "reason": "0 visible pixels < 2000"
+      },
+      "match_after": null,
+      "layers": [
+        "hair_back"
+      ]
+    },
+    "body": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.5977,
+        "match": 0.5977,
+        "refine": {
+          "scale": [
+            1.000723,
+            0.999789
+          ],
+          "rotation_deg": -0.016676,
+          "shear_deg": -0.032513,
+          "shift": [
+            -0.0083,
+            0.1197
+          ]
+        },
+        "reason": "match gain -0.13 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 0.642476,
+      "match_before": 0.915511,
+      "colour": {
+        "applied": true,
+        "pixels": 324032,
+        "gain": [
+          0.9899,
+          0.9908,
+          0.9911
+        ],
+        "offset": [
+          -0.13,
+          0.08,
+          0.12
+        ]
+      },
+      "match_after": 0.990295,
+      "layers": [
+        "body"
+      ]
+    },
+    "jacket_front": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.9608,
+        "match": 0.9608,
+        "refine": {
+          "scale": [
+            1.000149,
+            0.999681
+          ],
+          "rotation_deg": 0.000958,
+          "shear_deg": 0.006835,
+          "shift": [
+            -0.0423,
+            0.0566
+          ]
+        },
+        "reason": "match gain +0.03 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 1.0,
+      "match_before": 0.960771,
+      "colour": {
+        "applied": true,
+        "pixels": 223431,
+        "gain": [
+          0.9728,
+          0.9592,
+          0.9662
+        ],
+        "offset": [
+          3.58,
+          4.99,
+          4.07
+        ]
+      },
+      "match_after": 1.0,
+      "layers": [
+        "jacket_front"
+      ]
+    },
+    "face": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.4146,
+        "match": 0.4146,
+        "refine": {
+          "scale": [
+            1.020833,
+            1.05318
+          ],
+          "rotation_deg": 1.892523,
+          "shear_deg": 2.226226,
+          "shift": [
+            -8.3229,
+            -15.166
+          ]
+        },
+        "reason": "scale 1.0208 x 1.0532 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.468,
+      "match_before": 0.806646,
+      "colour": {
+        "applied": true,
+        "pixels": 122578,
+        "gain": [
+          0.8979,
+          0.8684,
+          0.8384
+        ],
+        "offset": [
+          21.32,
+          23.54,
+          27.87
+        ]
+      },
+      "match_after": 0.963387,
+      "layers": [
+        "face"
+      ]
+    },
+    "mouth_cover": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "none",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": null,
+        "match_resize": null,
+        "match": 1.0,
+        "refine": null,
+        "reason": null
+      },
+      "flags": [],
+      "visible_fraction": 0.759762,
+      "match_before": 1.0,
+      "colour": {
+        "applied": false,
+        "reason": "1790 visible pixels < 2000"
+      },
+      "match_after": 1.0,
+      "layers": []
+    },
+    "mouth_closed": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "none",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": null,
+        "match_resize": null,
+        "match": 1.0,
+        "refine": null,
+        "reason": null
+      },
+      "flags": [],
+      "visible_fraction": 1.0,
+      "match_before": 1.0,
+      "colour": {
+        "applied": false,
+        "reason": "396 visible pixels < 2000"
+      },
+      "match_after": 1.0,
+      "layers": [
+        "mouth_closed"
+      ]
+    },
+    "mouth_open": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.0,
+        "match": 0.0,
+        "refine": null,
+        "reason": "ECC did not converge"
+      },
+      "flags": [],
+      "visible_fraction": null,
+      "match_before": null,
+      "colour": {
+        "applied": false,
+        "reason": "check is off"
+      },
+      "match_after": null,
+      "layers": [
+        "mouth_open"
+      ]
+    },
+    "eye_white": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.1957,
+        "match": 0.1957,
+        "refine": {
+          "scale": [
+            1.389282,
+            0.043606
+          ],
+          "rotation_deg": -3.396649,
+          "shear_deg": 39.41508,
+          "shift": [
+            38.3547,
+            19.5309
+          ]
+        },
+        "reason": "scale 1.3893 x 0.0436 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.215993,
+      "match_before": 0.774094,
+      "colour": {
+        "applied": true,
+        "pixels": 5821,
+        "gain": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "offset": [
+          16.97,
+          18.71,
+          20.26
+        ]
+      },
+      "match_after": 0.76894,
+      "layers": [
+        "eye_white_r",
+        "eye_white_l"
+      ]
+    },
+    "eye_iris": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.7281,
+        "match": 0.7281,
+        "refine": {
+          "scale": [
+            1.000724,
+            1.004724
+          ],
+          "rotation_deg": -0.018014,
+          "shear_deg": 0.539401,
+          "shift": [
+            0.3151,
+            0.734
+          ]
+        },
+        "reason": "match gain -1.28 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 0.763338,
+      "match_before": 0.778586,
+      "colour": {
+        "applied": true,
+        "pixels": 12366,
+        "gain": [
+          0.822,
+          0.8,
+          0.8239
+        ],
+        "offset": [
+          28.1,
+          30.37,
+          28.97
+        ]
+      },
+      "match_after": 0.944856,
+      "layers": [
+        "eye_iris_r",
+        "eye_iris_l"
+      ]
+    },
+    "eye_lash": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.6091,
+        "match": 0.6091,
+        "refine": {
+          "scale": [
+            3.056179,
+            0.857131
+          ],
+          "rotation_deg": -14.82501,
+          "shear_deg": -75.107855,
+          "shift": [
+            -129.6578,
+            70.4026
+          ]
+        },
+        "reason": "scale 3.0562 x 0.8571 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": 0.652116,
+      "match_before": 0.836456,
+      "colour": {
+        "applied": true,
+        "pixels": 9661,
+        "gain": [
+          0.8,
+          1.25,
+          0.8
+        ],
+        "offset": [
+          38.14,
+          19.04,
+          31.29
+        ]
+      },
+      "match_after": 0.956819,
+      "layers": [
+        "eye_lash_r",
+        "eye_lash_l"
+      ]
+    },
+    "eye_close": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.1134,
+        "match": 0.1134,
+        "refine": {
+          "scale": [
+            0.988059,
+            0.242011
+          ],
+          "rotation_deg": -2.961988,
+          "shear_deg": 40.015847,
+          "shift": [
+            -3.1227,
+            -10.488
+          ]
+        },
+        "reason": "scale 0.9881 x 0.2420 is beyond ±3%"
+      },
+      "flags": [],
+      "visible_fraction": null,
+      "match_before": null,
+      "colour": {
+        "applied": false,
+        "reason": "check is off"
+      },
+      "match_after": null,
+      "layers": [
+        "eye_close_r",
+        "eye_close_l"
+      ]
+    },
+    "brow": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.3376,
+        "match": 0.3376,
+        "refine": null,
+        "reason": "too few overlapping opaque pixels (699 < 1000)"
+      },
+      "flags": [],
+      "visible_fraction": 0.176304,
+      "match_before": 0.620253,
+      "colour": {
+        "applied": false,
+        "reason": "237 visible pixels < 2000"
+      },
+      "match_after": 0.945368,
+      "layers": [
+        "brow_r",
+        "brow_l"
+      ]
+    },
+    "hair_front": {
+      "looks": [
+        "front"
+      ],
+      "registration": {
+        "method": "resize",
+        "matrix": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ]
+        ],
+        "group": "1752x2336",
+        "match_resize": 0.9517,
+        "match": 0.9517,
+        "refine": {
+          "scale": [
+            1.000213,
+            1.000202
+          ],
+          "rotation_deg": 0.003267,
+          "shear_deg": 0.008728,
+          "shift": [
+            0.0225,
+            0.0952
+          ]
+        },
+        "reason": "match gain +0.04 points is under 0.5"
+      },
+      "flags": [],
+      "visible_fraction": 1.0,
+      "match_before": 0.951673,
+      "colour": {
+        "applied": true,
+        "pixels": 419786,
+        "gain": [
+          0.9648,
+          0.9664,
+          0.9814
+        ],
+        "offset": [
+          5.3,
+          4.4,
+          1.89
+        ]
+      },
+      "match_after": 1.0,
+      "layers": [
+        "hair_front"
+      ]
+    }
+  },
+  "unused_inputs": [
+    "flap_fill.png"
+  ]
+}

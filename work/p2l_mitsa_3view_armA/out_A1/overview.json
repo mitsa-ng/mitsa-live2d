@@ -1,0 +1,2093 @@
+{
+  "overview": {
+    "project_id": "d3d4665f-a684-41ff-9be6-0228610678e2",
+    "state": "a783edeb-9c9f-4874-a751-30e5597d4d88:1:9",
+    "history_node_id": "history-74aab302-1f58-42f6-b0af-26165b88a83b",
+    "loaded": true,
+    "canvas": [
+      1752,
+      2336
+    ],
+    "parameters": {
+      "total": 59,
+      "items": [
+        {
+          "id": "ParamBackHairX",
+          "name": "Back Hair Sway",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamFringeX",
+          "name": "Fringe Sway",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamAngleX",
+          "name": "角度 X",
+          "min": -30.0,
+          "max": 30.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamAngleY",
+          "name": "角度 Y",
+          "min": -20.0,
+          "max": 20.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamAngleZ",
+          "name": "角度 Z",
+          "min": -30.0,
+          "max": 30.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamCheek",
+          "name": "脸红",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeLOpen",
+          "name": "左眼开合",
+          "min": 0.0,
+          "max": 2.0,
+          "default": 1.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeROpen",
+          "name": "右眼开合",
+          "min": 0.0,
+          "max": 2.0,
+          "default": 1.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallX",
+          "name": "眼球 X",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallY",
+          "name": "眼球 Y",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallForm",
+          "name": "果冻眼",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeLSmile",
+          "name": "左眼微笑",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeRSmile",
+          "name": "右眼微笑",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeLForm",
+          "name": "左眼形",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeRForm",
+          "name": "右眼形",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeLSquint",
+          "name": "左眼眯眼",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeRSquint",
+          "name": "右眼眯眼",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallLX",
+          "name": "左眼视线 X",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallLY",
+          "name": "左眼视线 Y",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallRX",
+          "name": "右眼视线 X",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamEyeBallRY",
+          "name": "右眼视线 Y",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowLY",
+          "name": "左眉 Y",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowRY",
+          "name": "右眉 Y",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowLX",
+          "name": "左眉 左右",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowRX",
+          "name": "右眉 左右",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowLAngle",
+          "name": "左眉 角度",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowRAngle",
+          "name": "右眉 角度",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowLForm",
+          "name": "左眉 变形",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamBrowRForm",
+          "name": "右眉 变形",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthForm",
+          "name": "嘴型",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthOpenY",
+          "name": "嘴巴开合",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamA",
+          "name": "口型 A",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamI",
+          "name": "口型 I",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamU",
+          "name": "口型 U",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamE",
+          "name": "口型 E",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamO",
+          "name": "口型 O",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthX",
+          "name": "嘴 左右",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthPuckerWiden",
+          "name": "嘟嘴 / 咧嘴",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthShrug",
+          "name": "耸嘴",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthPressLipOpen",
+          "name": "抿嘴 / 唇分开",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthFunnel",
+          "name": "嘴 漏斗口",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthCornerL",
+          "name": "左侧口角",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthCornerR",
+          "name": "右侧口角",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthPuckerWidenL",
+          "name": "左侧鼓抿 / 拉宽",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamMouthPuckerWidenR",
+          "name": "右侧鼓抿 / 拉宽",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamCheekPuff",
+          "name": "鼓腮",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamJawOpen",
+          "name": "下颌张开",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamBodyAngleX",
+          "name": "身体角度 X",
+          "min": -10.0,
+          "max": 10.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBodyAngleY",
+          "name": "身体角度 Y",
+          "min": -10.0,
+          "max": 10.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBodyAngleZ",
+          "name": "身体角度 Z",
+          "min": -10.0,
+          "max": 10.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBodyLean",
+          "name": "身体前后倾",
+          "min": -10.0,
+          "max": 10.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamProportion",
+          "name": "大小变（头身比）",
+          "min": -10.0,
+          "max": 10.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBreath",
+          "name": "呼吸",
+          "min": 0.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "normal",
+          "repeat": false
+        },
+        {
+          "id": "ParamBustY",
+          "name": "胸部 上下",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "ParamBustX",
+          "name": "胸部 左右",
+          "min": -1.0,
+          "max": 1.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f31",
+          "name": "上衣（预设） 1",
+          "min": -30.0,
+          "max": 30.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f32",
+          "name": "上衣（预设） 2",
+          "min": -30.0,
+          "max": 30.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f33",
+          "name": "上衣（预设） 3",
+          "min": -30.0,
+          "max": 30.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        },
+        {
+          "id": "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f59",
+          "name": "上衣（预设） Y",
+          "min": -30.0,
+          "max": 30.0,
+          "default": 0.0,
+          "kind": "blend_shape",
+          "repeat": false
+        }
+      ]
+    },
+    "layers": {
+      "total": 18,
+      "items": [
+        {
+          "id": "jacket_back",
+          "name": "jacket_back",
+          "role": "topwear",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "hair_back",
+          "name": "hair_back",
+          "role": "front_hair",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "body",
+          "name": "body",
+          "role": "unknown",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "jacket_front",
+          "name": "jacket_front",
+          "role": "topwear",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "face",
+          "name": "face",
+          "role": "face",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "mouth_closed",
+          "name": "mouth_closed",
+          "role": "mouth_close",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "mouth_open",
+          "name": "mouth_open",
+          "role": "mouth_open",
+          "side": "none",
+          "visible": true
+        },
+        {
+          "id": "eye_white_r",
+          "name": "eye_white_r",
+          "role": "eyewhite",
+          "side": "right",
+          "visible": true
+        },
+        {
+          "id": "eye_white_l",
+          "name": "eye_white_l",
+          "role": "eyewhite",
+          "side": "left",
+          "visible": true
+        },
+        {
+          "id": "eye_iris_r",
+          "name": "eye_iris_r",
+          "role": "irides",
+          "side": "right",
+          "visible": true
+        },
+        {
+          "id": "eye_iris_l",
+          "name": "eye_iris_l",
+          "role": "irides",
+          "side": "left",
+          "visible": true
+        },
+        {
+          "id": "eye_lash_r",
+          "name": "eye_lash_r",
+          "role": "eyelash",
+          "side": "right",
+          "visible": true
+        },
+        {
+          "id": "eye_lash_l",
+          "name": "eye_lash_l",
+          "role": "eyelash",
+          "side": "left",
+          "visible": true
+        },
+        {
+          "id": "eye_close_r",
+          "name": "eye_close_r",
+          "role": "eye_close",
+          "side": "right",
+          "visible": true
+        },
+        {
+          "id": "eye_close_l",
+          "name": "eye_close_l",
+          "role": "eye_close",
+          "side": "left",
+          "visible": true
+        },
+        {
+          "id": "brow_r",
+          "name": "brow_r",
+          "role": "eyebrow",
+          "side": "right",
+          "visible": true
+        },
+        {
+          "id": "brow_l",
+          "name": "brow_l",
+          "role": "eyebrow",
+          "side": "left",
+          "visible": true
+        },
+        {
+          "id": "hair_front",
+          "name": "hair_front",
+          "role": "front_hair",
+          "side": "none",
+          "visible": true
+        }
+      ]
+    },
+    "meshes": 18,
+    "deformers": {
+      "total": 24,
+      "items": [
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795859",
+          "name": "身体 XY",
+          "role": null,
+          "parent": null,
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64794c65616e",
+          "name": "身体前后倾与大小变",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795859",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795a427265617468",
+          "name": "身体 Z / 呼吸",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64794c65616e",
+          "children": 4
+        },
+        {
+          "target": "rotation:modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164526f746174696f6e",
+          "name": "头部 Z 旋转",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d426f64795a427265617468",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164436f6e7461696e6572",
+          "name": "头部容器",
+          "role": null,
+          "parent": "rotation:modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164526f746174696f6e",
+          "children": 2
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e74466f6c6c6f77",
+          "name": "前发头部跟随",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164436f6e7461696e6572",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e7450687973696373",
+          "name": "前发物理摆动",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d4861697246726f6e74466f6c6c6f77",
+          "children": 2
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+          "name": "面部弯曲变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d48656164436f6e7461696e6572",
+          "children": 4
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7773",
+          "name": "双眉",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+          "children": 2
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7753686170654c",
+          "name": "左眉变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7773",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f77536861706552",
+          "name": "右眉变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d42726f7773",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796573",
+          "name": "双眼",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+          "children": 2
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796553686170654c",
+          "name": "左眼变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796573",
+          "children": 4
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d457965536861706552",
+          "name": "右眼变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796573",
+          "children": 4
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d4972697350726573657276654c",
+          "name": "左瞳孔二维保持",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796553686170654c",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796547617a654c",
+          "name": "左视线",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d4972697350726573657276654c",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d49726973507265736572766552",
+          "name": "右瞳孔二维保持",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d457965536861706552",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796547617a6552",
+          "name": "右视线",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d49726973507265736572766552",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d4d6f7574685368617065426f7468",
+          "name": "嘴部变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+          "children": 2
+        },
+        {
+          "target": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d46616365436f6e746f7572",
+          "name": "脸变形器",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d466163654e696e65506f7365",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579656c6173684c5f536861706530",
+          "name": "eye_lash_l 形状",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796553686170654c",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579656c617368525f536861706530",
+          "name": "eye_lash_r 形状",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d457965536861706552",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m15:7368617265642f6465666f726d65723a4172744d65736845796577686974654c5f536861706530",
+          "name": "eye_white_l 形状",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d45796553686170654c",
+          "children": 1
+        },
+        {
+          "target": "warp:modifier:m15:7368617265642f6465666f726d65723a4172744d6573684579657768697465525f536861706530",
+          "name": "eye_white_r 形状",
+          "role": null,
+          "parent": "warp:modifier:m1:7368617265642f6465666f726d65723a4465666f726d457965536861706552",
+          "children": 1
+        }
+      ]
+    },
+    "physics": {
+      "total": 7,
+      "items": [
+        {
+          "id": "modifier:m25:70687973696373",
+          "name": "果冻眼",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamEyeLOpen",
+            "ParamEyeROpen"
+          ],
+          "outputs": [
+            "ParamEyeBallForm"
+          ]
+        },
+        {
+          "id": "modifier:m31:706879736963733a30",
+          "name": "上衣（预设）",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamBodyAngleX"
+          ],
+          "outputs": [
+            "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f31"
+          ]
+        },
+        {
+          "id": "modifier:m31:706879736963733a31",
+          "name": "上衣（预设）",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamBodyAngleZ"
+          ],
+          "outputs": [
+            "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f32"
+          ]
+        },
+        {
+          "id": "modifier:m31:706879736963733a32",
+          "name": "上衣（预设）",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamBodyAngleX"
+          ],
+          "outputs": [
+            "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f33"
+          ]
+        },
+        {
+          "id": "modifier:m31:706879736963733a33",
+          "name": "上衣（预设）",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamBodyAngleY"
+          ],
+          "outputs": [
+            "modifier:m31:73696d756c6174696f6e3a506172616d53696d707265736574746f705f59"
+          ]
+        },
+        {
+          "id": "modifier:m32:70687973696373",
+          "name": "Fringe Sway",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamAngleX",
+            "ParamAngleZ"
+          ],
+          "outputs": [
+            "ParamFringeX"
+          ]
+        },
+        {
+          "id": "modifier:m33:70687973696373",
+          "name": "Back Hair Sway",
+          "origin": "modifier",
+          "enabled": true,
+          "inputs": [
+            "ParamAngleX",
+            "ParamAngleZ"
+          ],
+          "outputs": [
+            "ParamBackHairX"
+          ]
+        }
+      ]
+    },
+    "motions": {
+      "total": 5,
+      "items": [
+        {
+          "id": "modifier:m26:6d6f74696f6e",
+          "name": "Idle",
+          "duration": 12.0,
+          "loop": true
+        },
+        {
+          "id": "modifier:m27:6d6f74696f6e",
+          "name": "Blink",
+          "duration": 1.2,
+          "loop": false
+        },
+        {
+          "id": "modifier:m28:6d6f74696f6e",
+          "name": "Nod",
+          "duration": 1.58,
+          "loop": false
+        },
+        {
+          "id": "modifier:m29:6d6f74696f6e",
+          "name": "Shake",
+          "duration": 1.67,
+          "loop": false
+        },
+        {
+          "id": "modifier:m30:6d6f74696f6e",
+          "name": "Talk",
+          "duration": 6.0399995,
+          "loop": false
+        }
+      ]
+    }
+  },
+  "project": {
+    "scope": "project",
+    "state": "a783edeb-9c9f-4874-a751-30e5597d4d88:1:9",
+    "project_id": "d3d4665f-a684-41ff-9be6-0228610678e2",
+    "history_node_id": "history-74aab302-1f58-42f6-b0af-26165b88a83b",
+    "loaded": true,
+    "busy": false,
+    "canvas": [
+      1752,
+      2336
+    ],
+    "layers": 18,
+    "parameters": 59,
+    "quality": {
+      "overrides": {
+        "version": 4,
+        "domain": "overrides",
+        "fence": "observation",
+        "decision": "accept",
+        "can_proceed": true,
+        "complete": true,
+        "scope": "Edits of swing and baked-simulation keyforms, merged per control point or vertex with the current generation. Only whether each override applied is checked, not how the merged shape looks.",
+        "checks": [
+          {
+            "id": "generated_overrides",
+            "scope": "Edits of swing and baked-simulation keyforms, merged per control point or vertex with the current generation. Only whether each override applied is checked, not how the merged shape looks.",
+            "complete": true
+          },
+          {
+            "id": "superseded_entries",
+            "scope": "Journal entries before a version 2 split that failed only on the meshes it supersedes and replayed as no-ops.",
+            "complete": true
+          },
+          {
+            "id": "see_through",
+            "scope": "Copies of brows and eye lines over the bangs the settings ask for, of the features the generated base found the bangs cover.",
+            "complete": true
+          }
+        ],
+        "findings": []
+      },
+      "regeneration": {
+        "version": 2,
+        "domain": "regeneration",
+        "fence": "observation",
+        "decision": "accept",
+        "can_proceed": true,
+        "complete": true,
+        "scope": "What the last regeneration could not carry over cleanly when it merged the user's edits onto the generators' new output.",
+        "checks": [
+          {
+            "id": "regeneration_merge",
+            "scope": "What the last regeneration could not carry over cleanly when it merged the user's edits onto the generators' new output.",
+            "complete": true
+          },
+          {
+            "id": "regeneration_repair",
+            "scope": "Earlier regenerations this build merges differently, in a way that reaches the rig; updating the generated rig repairs them.",
+            "complete": true
+          }
+        ],
+        "findings": []
+      },
+      "skeleton": {
+        "version": 1,
+        "domain": "skeleton",
+        "fence": "observation",
+        "decision": "accept",
+        "can_proceed": true,
+        "complete": true,
+        "scope": "Whether every mesh bound to a bone follows it, and every mesh on the body follows the torso's bend.",
+        "checks": [
+          {
+            "id": "skeleton_reach",
+            "scope": "Whether every mesh bound to a bone follows it, and every mesh on the body follows the torso's bend.",
+            "complete": true
+          }
+        ],
+        "findings": []
+      }
+    }
+  },
+  "layers": {
+    "scope": "layers",
+    "state": "a783edeb-9c9f-4874-a751-30e5597d4d88:1:9",
+    "project_id": "d3d4665f-a684-41ff-9be6-0228610678e2",
+    "history_node_id": "history-74aab302-1f58-42f6-b0af-26165b88a83b",
+    "items": [
+      {
+        "id": "jacket_back",
+        "name": "jacket_back",
+        "visible": true,
+        "role": "topwear",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "clothes",
+          "top"
+        ],
+        "material_id": "mat_dbe5965e851e",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 26.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          499.0,
+          1141.0,
+          1224.0,
+          1834.0
+        ]
+      },
+      {
+        "id": "hair_back",
+        "name": "hair_back",
+        "visible": true,
+        "role": "front_hair",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "front",
+          "hair"
+        ],
+        "material_id": "mat_2d3f165e8c93",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 26.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          338.0,
+          192.0,
+          1402.0,
+          877.0
+        ]
+      },
+      {
+        "id": "body",
+        "name": "body",
+        "visible": true,
+        "role": "unknown",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "clothes"
+        ],
+        "material_id": "mat_fab32132c4b0",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 40.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          501.0,
+          939.0,
+          1221.0,
+          2256.0
+        ]
+      },
+      {
+        "id": "jacket_front",
+        "name": "jacket_front",
+        "visible": true,
+        "role": "topwear",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "clothes",
+          "top"
+        ],
+        "material_id": "mat_6015cb72cc7e",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 26.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          499.0,
+          1141.0,
+          1224.0,
+          1834.0
+        ]
+      },
+      {
+        "id": "face",
+        "name": "face",
+        "visible": true,
+        "role": "face",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "face"
+        ],
+        "material_id": "mat_326d7519bf25",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "DOUBLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 26.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          505.0,
+          423.0,
+          1270.0,
+          1028.0
+        ]
+      },
+      {
+        "id": "mouth_closed",
+        "name": "mouth_closed",
+        "visible": true,
+        "role": "mouth_close",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "closed",
+          "mouth"
+        ],
+        "material_id": "mat_a910dda8cf97",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          816.0,
+          904.0,
+          904.0,
+          930.0
+        ]
+      },
+      {
+        "id": "mouth_open",
+        "name": "mouth_open",
+        "visible": true,
+        "role": "mouth_open",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "mouth",
+          "open"
+        ],
+        "material_id": "mat_5f0c457061c4",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          799.0,
+          881.0,
+          912.0,
+          964.0
+        ]
+      },
+      {
+        "id": "eye_white_r",
+        "name": "eye_white_r",
+        "visible": true,
+        "role": "eyewhite",
+        "side": "right",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "eye",
+          "right",
+          "white"
+        ],
+        "material_id": "mat_52f49069fa3b",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          589.0,
+          725.0,
+          754.0,
+          821.0
+        ]
+      },
+      {
+        "id": "eye_white_l",
+        "name": "eye_white_l",
+        "visible": true,
+        "role": "eyewhite",
+        "side": "left",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "eye",
+          "left",
+          "white"
+        ],
+        "material_id": "mat_1b6066e32dcf",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          927.0,
+          708.0,
+          1109.0,
+          806.0
+        ]
+      },
+      {
+        "id": "eye_iris_r",
+        "name": "eye_iris_r",
+        "visible": true,
+        "role": "irides",
+        "side": "right",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "eye",
+          "iris",
+          "right"
+        ],
+        "material_id": "mat_777ae5d10246",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          661.0,
+          720.0,
+          756.0,
+          823.0
+        ]
+      },
+      {
+        "id": "eye_iris_l",
+        "name": "eye_iris_l",
+        "visible": true,
+        "role": "irides",
+        "side": "left",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "eye",
+          "iris",
+          "left"
+        ],
+        "material_id": "mat_6cd97f455742",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          941.0,
+          704.0,
+          1040.0,
+          809.0
+        ]
+      },
+      {
+        "id": "eye_lash_r",
+        "name": "eye_lash_r",
+        "visible": true,
+        "role": "eyelash",
+        "side": "right",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "eye",
+          "lash",
+          "right"
+        ],
+        "material_id": "mat_15bcad2d1ee7",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          531.0,
+          669.0,
+          759.0,
+          829.0
+        ]
+      },
+      {
+        "id": "eye_lash_l",
+        "name": "eye_lash_l",
+        "visible": true,
+        "role": "eyelash",
+        "side": "left",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "eye",
+          "lash",
+          "left"
+        ],
+        "material_id": "mat_6f9077172333",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          910.0,
+          653.0,
+          1139.0,
+          812.0
+        ]
+      },
+      {
+        "id": "eye_close_r",
+        "name": "eye_close_r",
+        "visible": true,
+        "role": "eye_close",
+        "side": "right",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "close",
+          "closed",
+          "eye",
+          "right"
+        ],
+        "material_id": "mat_10dadb51f5ba",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 40.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          582.0,
+          775.0,
+          755.0,
+          833.0
+        ]
+      },
+      {
+        "id": "eye_close_l",
+        "name": "eye_close_l",
+        "visible": true,
+        "role": "eye_close",
+        "side": "left",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "close",
+          "closed",
+          "eye",
+          "left"
+        ],
+        "material_id": "mat_47bcd0d25dca",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 40.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          932.0,
+          760.0,
+          1116.0,
+          810.0
+        ]
+      },
+      {
+        "id": "brow_r",
+        "name": "brow_r",
+        "visible": true,
+        "role": "eyebrow",
+        "side": "right",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "brow",
+          "right"
+        ],
+        "material_id": "mat_e34da953ff68",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          524.0,
+          557.0,
+          732.0,
+          629.0
+        ]
+      },
+      {
+        "id": "brow_l",
+        "name": "brow_l",
+        "visible": true,
+        "role": "eyebrow",
+        "side": "left",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "brow",
+          "left"
+        ],
+        "material_id": "mat_34eef9a9a973",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 18.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          926.0,
+          531.0,
+          1141.0,
+          578.0
+        ]
+      },
+      {
+        "id": "hair_front",
+        "name": "hair_front",
+        "visible": true,
+        "role": "front_hair",
+        "side": "none",
+        "type": "preset",
+        "parameter": "",
+        "switch_id": 0,
+        "tags": [
+          "front",
+          "hair"
+        ],
+        "material_id": "mat_307dfe089d2b",
+        "mesh": {
+          "overridden": false,
+          "outerMargin": 1.0,
+          "edgeMode": "SINGLE",
+          "edgeWidth": 10.0,
+          "maxEdgeDistance": 12.0,
+          "interiorDensity": 26.0,
+          "fillAlgorithm": "GRADED_POISSON",
+          "suppressBoundaryDiagonals": false,
+          "fillParameters": {
+            "poisson": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "jitter": 0.45
+            },
+            "quadtree": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "angle": 0.0
+            },
+            "fractal": {
+              "edgeRatio": 2.0,
+              "gradation": 2.0,
+              "angle": 0.0
+            },
+            "paving": {
+              "edgeRatio": 2.0,
+              "gradation": 1.0,
+              "maxRows": 12
+            }
+          },
+          "wrap": 0.0,
+          "alphaCoverage": false,
+          "alphaThreshold": 8
+        },
+        "bounds": [
+          338.0,
+          355.0,
+          1336.0,
+          931.0
+        ]
+      }
+    ],
+    "total": 18
+  },
+  "post_rig_summary": {
+    "rebound": 0,
+    "keyforms": 0,
+    "warnings": []
+  },
+  "elapsed_rig_s": 68.34
+}

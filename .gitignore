@@ -1,0 +1,7 @@
+# upstream clone of langcore-live2d-studio; the mitsa packs are copied to studio-packs/
+studio/
+# separate repo: tts-voice-notes
+RVC/
+tools/
+.DS_Store
+__pycache__/

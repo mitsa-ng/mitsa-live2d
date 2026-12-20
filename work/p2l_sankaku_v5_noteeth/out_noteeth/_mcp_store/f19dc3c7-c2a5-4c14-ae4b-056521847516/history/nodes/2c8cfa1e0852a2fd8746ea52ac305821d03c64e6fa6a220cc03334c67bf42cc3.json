@@ -1,0 +1,10 @@
+{
+    "version": 1,
+    "id": "history-ec620b80-38f6-4d56-a284-add20bfedcd3",
+    "parentId": "history-b13cc158-ad63-4b15-97ef-37b94a803346",
+    "revisionId": "revision-379f48618b3aa5d083ddb8f070ee37719cc83fd9bbbedf4cac00ef12edfb38fc",
+    "snapshotHash": "revision-379f48618b3aa5d083ddb8f070ee37719cc83fd9bbbedf4cac00ef12edfb38fc",
+    "summary": "Updated mesh settings for arm_l_down",
+    "actor": "agent",
+    "createdAt": "2026-12-16T19:27:35.587651Z"
+}
